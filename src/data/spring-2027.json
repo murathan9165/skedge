@@ -4,7 +4,7 @@
     "id": "spring-2027",
     "label": "Spring 2027"
   },
-  "importedAt": "2026-12-01T00:30:01.453Z",
+  "importedAt": "2026-12-02T09:35:56.481Z",
   "sections": [
     {
       "crn": "10369",
@@ -48,7 +48,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 24,
-      "seatsEnrolled": 20,
+      "seatsEnrolled": 18,
       "instructors": [
         "Kass, H"
       ],
@@ -295,7 +295,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 24,
-      "seatsEnrolled": 2,
+      "seatsEnrolled": 1,
       "instructors": [
         "Hardy, B"
       ],
@@ -361,7 +361,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 24,
-      "seatsEnrolled": 13,
+      "seatsEnrolled": 12,
       "instructors": [
         "Gallareta Cervera, T"
       ],
@@ -458,7 +458,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 24,
-      "seatsEnrolled": 13,
+      "seatsEnrolled": 12,
       "instructors": [
         "Williamson, E"
       ],
@@ -524,7 +524,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 24,
-      "seatsEnrolled": 13,
+      "seatsEnrolled": 12,
       "instructors": [
         "Hardy, B"
       ],
@@ -797,7 +797,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 16,
+      "seatsEnrolled": 17,
       "instructors": [
         "Blick, S"
       ],
@@ -830,7 +830,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 28,
-      "seatsEnrolled": 16,
+      "seatsEnrolled": 15,
       "instructors": [
         "Yi, S"
       ],
@@ -863,7 +863,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 28,
-      "seatsEnrolled": 19,
+      "seatsEnrolled": 18,
       "instructors": [
         "Hostetler, B"
       ],
@@ -1170,7 +1170,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 12,
-      "seatsEnrolled": 6,
+      "seatsEnrolled": 5,
       "instructors": [
         "Demosthene, F"
       ],
@@ -1956,7 +1956,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 30,
-      "seatsEnrolled": 6,
+      "seatsEnrolled": 5,
       "instructors": [
         "Gillen, K"
       ],
@@ -1989,7 +1989,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 30,
-      "seatsEnrolled": 2,
+      "seatsEnrolled": 1,
       "instructors": [
         "Moyer-Horner, L"
       ],
@@ -2022,7 +2022,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 30,
-      "seatsEnrolled": 10,
+      "seatsEnrolled": 8,
       "instructors": [
         "Clements, R"
       ],
@@ -2054,7 +2054,7 @@
       "title": "Microbiology",
       "credits": 4,
       "permission": null,
-      "seatLimit": 30,
+      "seatLimit": 24,
       "seatsEnrolled": 11,
       "instructors": [
         "Hillman, E"
@@ -2215,7 +2215,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 24,
-      "seatsEnrolled": 18,
+      "seatsEnrolled": 17,
       "instructors": [
         "Hicks, K"
       ],
@@ -2517,7 +2517,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 45,
-      "seatsEnrolled": 15,
+      "seatsEnrolled": 14,
       "instructors": [
         "Keller, J"
       ],
@@ -2550,7 +2550,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 45,
-      "seatsEnrolled": 16,
+      "seatsEnrolled": 15,
       "instructors": [
         "Keller, J"
       ],
@@ -2583,7 +2583,7 @@
       "credits": 2,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 4,
+      "seatsEnrolled": 3,
       "instructors": [
         "Garcia, S"
       ],
@@ -2614,7 +2614,7 @@
       "credits": 2,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 7,
+      "seatsEnrolled": 6,
       "instructors": [
         "Garcia, S"
       ],
@@ -2770,7 +2770,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 21,
+      "seatsEnrolled": 19,
       "instructors": [
         "Hunsen, M"
       ],
@@ -2802,7 +2802,7 @@
       "credits": 2,
       "permission": null,
       "seatLimit": 14,
-      "seatsEnrolled": 12,
+      "seatsEnrolled": 11,
       "instructors": [
         "Deifel, N"
       ],
@@ -2833,7 +2833,7 @@
       "credits": 2,
       "permission": null,
       "seatLimit": 14,
-      "seatsEnrolled": 11,
+      "seatsEnrolled": 10,
       "instructors": [
         "Hunter, N"
       ],
@@ -2864,7 +2864,7 @@
       "credits": 2,
       "permission": null,
       "seatLimit": 14,
-      "seatsEnrolled": 10,
+      "seatsEnrolled": 9,
       "instructors": [
         "Deifel, N"
       ],
@@ -3119,7 +3119,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 33,
-      "seatsEnrolled": 15,
+      "seatsEnrolled": 14,
       "instructors": [
         "Kontes, Z"
       ],
@@ -4291,7 +4291,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 18,
-      "seatsEnrolled": 13,
+      "seatsEnrolled": 12,
       "instructors": [
         "Sherman, J"
       ],
@@ -4442,7 +4442,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 7,
+      "seatsEnrolled": 6,
       "instructors": [
         "Kolliner, D"
       ],
@@ -4475,7 +4475,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 7,
+      "seatsEnrolled": 3,
       "instructors": [
         "Kolliner, D"
       ],
@@ -4508,7 +4508,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 8,
+      "seatsEnrolled": 9,
       "instructors": [
         "Rendell, L"
       ],
@@ -4540,7 +4540,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 2,
+      "seatsEnrolled": 1,
       "instructors": [
         "Rendell, L"
       ],
@@ -4927,7 +4927,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 4,
+      "seatsEnrolled": 3,
       "instructors": [
         "Jha, J"
       ],
@@ -4960,7 +4960,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 7,
+      "seatsEnrolled": 6,
       "instructors": [
         "Nath, M"
       ],
@@ -4993,7 +4993,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 4,
+      "seatsEnrolled": 3,
       "instructors": [
         "Kessler, R"
       ],
@@ -5085,7 +5085,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 15,
-      "seatsEnrolled": 4,
+      "seatsEnrolled": 3,
       "instructors": [
         "Quinn, A"
       ],
@@ -5144,7 +5144,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 9,
+      "seatsEnrolled": 8,
       "instructors": [
         "Leong, M"
       ],
@@ -5203,7 +5203,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 14,
-      "seatsEnrolled": 8,
+      "seatsEnrolled": 7,
       "instructors": [
         "Lobanov-Rostovsky, S"
       ],
@@ -5268,7 +5268,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 17,
-      "seatsEnrolled": 9,
+      "seatsEnrolled": 8,
       "instructors": [
         "Lobanov-Rostovsky, S"
       ],
@@ -5462,7 +5462,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 18,
-      "seatsEnrolled": 8,
+      "seatsEnrolled": 7,
       "instructors": [
         "Grace, A"
       ],
@@ -6110,7 +6110,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 30,
-      "seatsEnrolled": 14,
+      "seatsEnrolled": 12,
       "instructors": [
         "Heindel, R"
       ],
@@ -6143,7 +6143,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 30,
-      "seatsEnrolled": 19,
+      "seatsEnrolled": 17,
       "instructors": [
         "Gray, R"
       ],
@@ -6270,7 +6270,7 @@
       "credits": 2,
       "permission": "PI",
       "seatLimit": 12,
-      "seatsEnrolled": 6,
+      "seatsEnrolled": 5,
       "instructors": [
         "Shakya, K"
       ],
@@ -7501,7 +7501,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 7,
+      "seatsEnrolled": 5,
       "instructors": [
         "Gee, M"
       ],
@@ -7699,7 +7699,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 15,
+      "seatsEnrolled": 13,
       "instructors": [
         "Edwards, D"
       ],
@@ -7884,39 +7884,6 @@
       }
     },
     {
-      "crn": "10634",
-      "subject": "MATH",
-      "catalogNumber": "447",
-      "sectionNumber": "01",
-      "courseCode": "MATH 447",
-      "title": "Adv Topics: Optimal Control",
-      "credits": 4,
-      "permission": null,
-      "seatLimit": 20,
-      "seatsEnrolled": 2,
-      "instructors": [
-        "Gee, M"
-      ],
-      "meetingStatus": "scheduled",
-      "meetings": [
-        {
-          "days": [
-            "M",
-            "W",
-            "F"
-          ],
-          "startTime": "14:10",
-          "endTime": "15:00",
-          "room": ""
-        }
-      ],
-      "prerequisite": {
-        "status": "known",
-        "text": "Prerequisite: MATH 347.",
-        "sourceUrl": "https://www.kenyon.edu/academics/departments-and-majors/mathematics-statistics/academic-program-requirements/courses-in-mathematics/"
-      }
-    },
-    {
       "crn": "10056",
       "subject": "MATH",
       "catalogNumber": "498",
@@ -7948,7 +7915,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 19,
+      "seatsEnrolled": 18,
       "instructors": [
         "Leatherman, E"
       ],
@@ -8038,6 +8005,39 @@
       }
     },
     {
+      "crn": "10792",
+      "subject": "STAT",
+      "catalogNumber": "106",
+      "sectionNumber": "04",
+      "courseCode": "STAT 106",
+      "title": "Elements of Statistics",
+      "credits": 4,
+      "permission": null,
+      "seatLimit": 25,
+      "seatsEnrolled": null,
+      "instructors": [
+        "Gee, M"
+      ],
+      "meetingStatus": "scheduled",
+      "meetings": [
+        {
+          "days": [
+            "M",
+            "W",
+            "F"
+          ],
+          "startTime": "14:10",
+          "endTime": "15:00",
+          "room": ""
+        }
+      ],
+      "prerequisite": {
+        "status": "none",
+        "text": "No prerequisite.",
+        "sourceUrl": "https://www.kenyon.edu/academics/departments-and-majors/mathematics-statistics/academic-program-requirements/courses-in-statistics/"
+      }
+    },
+    {
       "crn": "10640",
       "subject": "STAT",
       "catalogNumber": "206",
@@ -8047,7 +8047,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 6,
+      "seatsEnrolled": 7,
       "instructors": [
         "Hartlaub, B"
       ],
@@ -8708,7 +8708,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 18,
-      "seatsEnrolled": 16,
+      "seatsEnrolled": 17,
       "instructors": [
         "Dairon, P"
       ],
@@ -9502,7 +9502,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 8,
+      "seatsEnrolled": 7,
       "instructors": [
         "Sierra, M"
       ],
@@ -9629,7 +9629,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 10,
+      "seatsEnrolled": 9,
       "instructors": [
         "Sanders, R"
       ],
@@ -9689,6 +9689,39 @@
       "prerequisite": {
         "status": "known",
         "text": "Prerequisite: MUSC 101 or placement.",
+        "sourceUrl": "https://www.kenyon.edu/academics/departments-and-majors/music/academic-program-requirements/courses-in-music/"
+      }
+    },
+    {
+      "crn": "10791",
+      "subject": "MUSC",
+      "catalogNumber": "124",
+      "sectionNumber": "00",
+      "courseCode": "MUSC 124",
+      "title": "Intro to Computer Music",
+      "credits": 4,
+      "permission": null,
+      "seatLimit": 25,
+      "seatsEnrolled": null,
+      "instructors": [
+        "Feller, R"
+      ],
+      "meetingStatus": "scheduled",
+      "meetings": [
+        {
+          "days": [
+            "M",
+            "W",
+            "F"
+          ],
+          "startTime": "13:10",
+          "endTime": "14:00",
+          "room": ""
+        }
+      ],
+      "prerequisite": {
+        "status": "none",
+        "text": "No prerequisite.",
         "sourceUrl": "https://www.kenyon.edu/academics/departments-and-majors/music/academic-program-requirements/courses-in-music/"
       }
     },
@@ -12072,37 +12105,6 @@
       "prerequisite": {
         "status": "known",
         "text": "Prerequisite: MUSC 202, 203, 204, or 205.",
-        "sourceUrl": "https://www.kenyon.edu/academics/departments-and-majors/music/academic-program-requirements/courses-in-music/"
-      }
-    },
-    {
-      "crn": "10618",
-      "subject": "MUSC",
-      "catalogNumber": "322",
-      "sectionNumber": "00",
-      "courseCode": "MUSC 322",
-      "title": "Composition",
-      "credits": 4,
-      "permission": null,
-      "seatLimit": 12,
-      "seatsEnrolled": 1,
-      "instructors": [
-        "Feller, R"
-      ],
-      "meetingStatus": "scheduled",
-      "meetings": [
-        {
-          "days": [
-            "W"
-          ],
-          "startTime": "19:00",
-          "endTime": "22:00",
-          "room": ""
-        }
-      ],
-      "prerequisite": {
-        "status": "known",
-        "text": "Prerequisite: MUSC 102, 105 or 107 and 122Y.",
         "sourceUrl": "https://www.kenyon.edu/academics/departments-and-majors/music/academic-program-requirements/courses-in-music/"
       }
     },
@@ -14928,7 +14930,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 8,
+      "seatsEnrolled": 4,
       "instructors": [
         "Rudolph, L"
       ],
@@ -15054,7 +15056,7 @@
       "courseCode": "NEUR 275D",
       "title": "Animal Cognition",
       "credits": 4,
-      "permission": null,
+      "permission": "PI",
       "seatLimit": 8,
       "seatsEnrolled": 8,
       "instructors": [
@@ -15206,7 +15208,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 11,
+      "seatsEnrolled": 10,
       "instructors": [
         "Bradner, A"
       ],
@@ -15336,7 +15338,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 13,
+      "seatsEnrolled": 11,
       "instructors": [
         "DePascuale, J"
       ],
@@ -15645,7 +15647,7 @@
       "title": "Geology",
       "credits": 4,
       "permission": null,
-      "seatLimit": 24,
+      "seatLimit": 28,
       "seatsEnrolled": 24,
       "instructors": [
         "Holdener, E"
@@ -16443,7 +16445,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 10,
+      "seatsEnrolled": 9,
       "instructors": [
         "Camerra-Rowe, P"
       ],
@@ -16509,7 +16511,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 18,
+      "seatsEnrolled": 17,
       "instructors": [
         "McAllister, J"
       ],
@@ -16816,7 +16818,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 35,
-      "seatsEnrolled": 10,
+      "seatsEnrolled": 8,
       "instructors": [
         "Dickens, L"
       ],
@@ -17240,7 +17242,7 @@
       "courseCode": "PSYC 275D",
       "title": "Animal Cognition",
       "credits": 4,
-      "permission": null,
+      "permission": "PI",
       "seatLimit": 15,
       "seatsEnrolled": 15,
       "instructors": [
@@ -17634,7 +17636,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 13,
+      "seatsEnrolled": 12,
       "instructors": [
         "Brennan, J"
       ],
@@ -17666,7 +17668,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 8,
+      "seatsEnrolled": 7,
       "instructors": [
         "Rocklin, A"
       ],
@@ -17922,7 +17924,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 9,
+      "seatsEnrolled": 8,
       "instructors": [
         "Tetenbaum, N"
       ],
@@ -18065,7 +18067,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 20,
+      "seatsEnrolled": 19,
       "instructors": [
         "Theis, N"
       ],
