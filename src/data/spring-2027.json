@@ -4,7 +4,7 @@
     "id": "spring-2027",
     "label": "Spring 2027"
   },
-  "importedAt": "2026-12-02T09:35:56.481Z",
+  "importedAt": "2026-12-03T13:58:47.556Z",
   "sections": [
     {
       "crn": "10369",
@@ -394,7 +394,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 15,
-      "seatsEnrolled": null,
+      "seatsEnrolled": 1,
       "instructors": [
         "Novotny, C"
       ],
@@ -2278,7 +2278,7 @@
       "title": "Neuromuscular Systems",
       "credits": 4,
       "permission": "PI",
-      "seatLimit": 6,
+      "seatLimit": 8,
       "seatsEnrolled": 5,
       "instructors": [
         "Petersen, S"
@@ -3510,6 +3510,36 @@
       }
     },
     {
+      "crn": "10793",
+      "subject": "COMP",
+      "catalogNumber": "191",
+      "sectionNumber": "01",
+      "courseCode": "COMP 191",
+      "title": "ST: How Tech Works",
+      "credits": 4,
+      "permission": null,
+      "seatLimit": 20,
+      "seatsEnrolled": null,
+      "instructors": [
+        "Skon, J"
+      ],
+      "meetingStatus": "scheduled",
+      "meetings": [
+        {
+          "days": [
+            "T",
+            "R"
+          ],
+          "startTime": "13:10",
+          "endTime": "14:30",
+          "room": ""
+        }
+      ],
+      "prerequisite": {
+        "status": "unavailable"
+      }
+    },
+    {
       "crn": "10749",
       "subject": "COMP",
       "catalogNumber": "236",
@@ -3569,38 +3599,6 @@
       ],
       "prerequisite": {
         "status": "unavailable"
-      }
-    },
-    {
-      "crn": "10750",
-      "subject": "COMP",
-      "catalogNumber": "348",
-      "sectionNumber": "00",
-      "courseCode": "COMP 348",
-      "title": "Software & System Design",
-      "credits": 4,
-      "permission": null,
-      "seatLimit": 20,
-      "seatsEnrolled": null,
-      "instructors": [
-        "Skon, J"
-      ],
-      "meetingStatus": "scheduled",
-      "meetings": [
-        {
-          "days": [
-            "T",
-            "R"
-          ],
-          "startTime": "13:10",
-          "endTime": "14:30",
-          "room": ""
-        }
-      ],
-      "prerequisite": {
-        "status": "known",
-        "text": "Prerequisite: 218 or 318.",
-        "sourceUrl": "https://www.kenyon.edu/academics/departments-and-majors/computing/academic-program-requirements/courses-in-computing/"
       }
     },
     {
@@ -4068,7 +4066,7 @@
       "courseCode": "DRAM 243",
       "title": "Lighting Design",
       "credits": 4,
-      "permission": null,
+      "permission": "PI",
       "seatLimit": 10,
       "seatsEnrolled": 7,
       "instructors": [
@@ -4540,7 +4538,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 1,
+      "seatsEnrolled": 2,
       "instructors": [
         "Rendell, L"
       ],
@@ -4960,7 +4958,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 6,
+      "seatsEnrolled": 7,
       "instructors": [
         "Nath, M"
       ],
@@ -4993,7 +4991,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 3,
+      "seatsEnrolled": 4,
       "instructors": [
         "Kessler, R"
       ],
@@ -6238,7 +6236,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 16,
-      "seatsEnrolled": 13,
+      "seatsEnrolled": 14,
       "instructors": [
         "Shakya, K"
       ],
@@ -6727,7 +6725,7 @@
       "title": "History of N Amer Indians",
       "credits": 4,
       "permission": null,
-      "seatLimit": 25,
+      "seatLimit": 23,
       "seatsEnrolled": 23,
       "instructors": [
         "Bottiger, P"
@@ -7567,7 +7565,7 @@
       "credits": 2,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 9,
+      "seatsEnrolled": 11,
       "instructors": [
         "Aydin, N"
       ],
@@ -7600,7 +7598,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 9,
+      "seatsEnrolled": 10,
       "instructors": [
         "Edwards, D"
       ],
@@ -9100,7 +9098,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 18,
-      "seatsEnrolled": 12,
+      "seatsEnrolled": 13,
       "instructors": [
         "Hang, T"
       ],
@@ -9629,7 +9627,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 9,
+      "seatsEnrolled": 10,
       "instructors": [
         "Sanders, R"
       ],
@@ -14994,7 +14992,7 @@
       "title": "Neuromuscular Systems",
       "credits": 4,
       "permission": "PI",
-      "seatLimit": 10,
+      "seatLimit": 13,
       "seatsEnrolled": 10,
       "instructors": [
         "Petersen, S"
@@ -15305,7 +15303,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 10,
+      "seatsEnrolled": 11,
       "instructors": [
         "Lottenbach, H"
       ],
@@ -15806,7 +15804,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 48,
-      "seatsEnrolled": 6,
+      "seatsEnrolled": 8,
       "instructors": [
         "Turner, P"
       ],
@@ -15839,7 +15837,7 @@
       "credits": 2,
       "permission": null,
       "seatLimit": 14,
-      "seatsEnrolled": 2,
+      "seatsEnrolled": 3,
       "instructors": [
         "Turner, P"
       ],
@@ -15870,7 +15868,7 @@
       "credits": 2,
       "permission": null,
       "seatLimit": 14,
-      "seatsEnrolled": 4,
+      "seatsEnrolled": 5,
       "instructors": [
         "Loveland, G"
       ],
@@ -18296,7 +18294,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 3,
+      "seatsEnrolled": 4,
       "instructors": [
         "Raza, S"
       ],
