@@ -4,7 +4,7 @@
     "id": "spring-2027",
     "label": "Spring 2027"
   },
-  "importedAt": "2026-12-08T22:42:08.698Z",
+  "importedAt": "2026-12-10T01:51:34.110Z",
   "sections": [
     {
       "crn": "10369",
@@ -328,7 +328,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 24,
-      "seatsEnrolled": 20,
+      "seatsEnrolled": 21,
       "instructors": [
         "Murphy, K"
       ],
@@ -491,7 +491,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 24,
-      "seatsEnrolled": 21,
+      "seatsEnrolled": 23,
       "instructors": [
         "Williamson, E"
       ],
@@ -797,7 +797,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 25,
-      "seatsEnrolled": 26,
+      "seatsEnrolled": 25,
       "instructors": [
         "Blick, S"
       ],
@@ -830,7 +830,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 28,
-      "seatsEnrolled": 28,
+      "seatsEnrolled": 27,
       "instructors": [
         "Yi, S"
       ],
@@ -961,7 +961,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 16,
+      "seatsEnrolled": 17,
       "instructors": [
         "Porter, A"
       ],
@@ -1138,7 +1138,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 11,
-      "seatsEnrolled": 8,
+      "seatsEnrolled": 9,
       "instructors": [
         "Ishimura, M"
       ],
@@ -1202,7 +1202,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 12,
-      "seatsEnrolled": 11,
+      "seatsEnrolled": 12,
       "instructors": [
         "Johnston, J"
       ],
@@ -1359,7 +1359,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 12,
-      "seatsEnrolled": 15,
+      "seatsEnrolled": 16,
       "instructors": [
         "Demosthene, F"
       ],
@@ -1455,7 +1455,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 12,
-      "seatsEnrolled": 6,
+      "seatsEnrolled": 5,
       "instructors": [
         "Johnston, J"
       ],
@@ -1488,7 +1488,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 8,
-      "seatsEnrolled": 5,
+      "seatsEnrolled": 6,
       "instructors": [
         "Ishimura, M"
       ],
@@ -1614,7 +1614,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 12,
-      "seatsEnrolled": 2,
+      "seatsEnrolled": 3,
       "instructors": [
         "Kilic-Schubel, N"
       ],
@@ -1926,7 +1926,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 30,
-      "seatsEnrolled": 30,
+      "seatsEnrolled": 31,
       "instructors": [
         "Gillen, K"
       ],
@@ -2025,7 +2025,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 24,
-      "seatsEnrolled": 14,
+      "seatsEnrolled": 15,
       "instructors": [
         "Hillman, E"
       ],
@@ -2089,7 +2089,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 24,
-      "seatsEnrolled": 18,
+      "seatsEnrolled": 19,
       "instructors": [
         "Wright, N"
       ],
@@ -2154,7 +2154,7 @@
       "credits": 2,
       "permission": null,
       "seatLimit": 10,
-      "seatsEnrolled": 8,
+      "seatsEnrolled": 9,
       "instructors": [
         "Gillen, C"
       ],
@@ -2487,7 +2487,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 45,
-      "seatsEnrolled": 30,
+      "seatsEnrolled": 31,
       "instructors": [
         "Keller, J"
       ],
@@ -2615,7 +2615,7 @@
       "credits": 2,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 14,
+      "seatsEnrolled": 15,
       "instructors": [
         "Keller, J"
       ],
@@ -2677,7 +2677,7 @@
       "credits": 2,
       "permission": "PI",
       "seatLimit": 12,
-      "seatsEnrolled": 6,
+      "seatsEnrolled": 5,
       "instructors": [
         "Garcia, S"
       ],
@@ -2708,7 +2708,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 28,
-      "seatsEnrolled": 25,
+      "seatsEnrolled": 26,
       "instructors": [
         "Hunsen, M"
       ],
@@ -2740,7 +2740,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 28,
-      "seatsEnrolled": 27,
+      "seatsEnrolled": 28,
       "instructors": [
         "Hunsen, M"
       ],
@@ -2803,7 +2803,7 @@
       "credits": 2,
       "permission": null,
       "seatLimit": 14,
-      "seatsEnrolled": 14,
+      "seatsEnrolled": 15,
       "instructors": [
         "Hunter, N"
       ],
@@ -2834,7 +2834,7 @@
       "credits": 2,
       "permission": null,
       "seatLimit": 14,
-      "seatsEnrolled": 14,
+      "seatsEnrolled": 15,
       "instructors": [
         "Deifel, N"
       ],
@@ -2865,7 +2865,7 @@
       "credits": 2,
       "permission": null,
       "seatLimit": 14,
-      "seatsEnrolled": null,
+      "seatsEnrolled": 4,
       "instructors": [
         "Dr. Staff"
       ],
@@ -3552,7 +3552,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 5,
+      "seatsEnrolled": 6,
       "instructors": [
         "Skon, J"
       ],
@@ -3710,7 +3710,7 @@
       "credits": 2,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 10,
+      "seatsEnrolled": 13,
       "instructors": [
         "Harris, I"
       ],
@@ -3806,7 +3806,7 @@
       "credits": 2,
       "permission": "PI",
       "seatLimit": 15,
-      "seatsEnrolled": 2,
+      "seatsEnrolled": 3,
       "instructors": [
         "Craig-Quijada, B"
       ],
@@ -3943,7 +3943,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 12,
-      "seatsEnrolled": 11,
+      "seatsEnrolled": 12,
       "instructors": [
         "Cappuccilli, C"
       ],
@@ -3976,7 +3976,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 12,
-      "seatsEnrolled": 15,
+      "seatsEnrolled": 16,
       "instructors": [
         "Dudley, A"
       ],
@@ -4007,7 +4007,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 10,
-      "seatsEnrolled": 9,
+      "seatsEnrolled": 10,
       "instructors": [
         "Dudley, A"
       ],
@@ -4071,7 +4071,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 10,
-      "seatsEnrolled": 8,
+      "seatsEnrolled": 7,
       "instructors": [
         "Wolf, R"
       ],
@@ -4104,7 +4104,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 12,
-      "seatsEnrolled": 9,
+      "seatsEnrolled": 8,
       "instructors": [
         "Riegel-Cobb, N"
       ],
@@ -4355,7 +4355,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 10,
-      "seatsEnrolled": 7,
+      "seatsEnrolled": 9,
       "instructors": [
         "Riegel-Cobb, N"
       ],
@@ -4541,7 +4541,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 20,
+      "seatsEnrolled": 21,
       "instructors": [
         "Rendell, L"
       ],
@@ -4573,7 +4573,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 20,
+      "seatsEnrolled": 19,
       "instructors": [
         "Glandon, P"
       ],
@@ -4606,7 +4606,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 21,
+      "seatsEnrolled": 22,
       "instructors": [
         "Glandon, P"
       ],
@@ -4898,7 +4898,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 8,
-      "seatsEnrolled": 8,
+      "seatsEnrolled": 9,
       "instructors": [
         "Rendell, L"
       ],
@@ -4928,7 +4928,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 16,
+      "seatsEnrolled": 15,
       "instructors": [
         "Jha, J"
       ],
@@ -5237,7 +5237,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 18,
-      "seatsEnrolled": 18,
+      "seatsEnrolled": 17,
       "instructors": [
         "Matz, J"
       ],
@@ -5269,7 +5269,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 17,
-      "seatsEnrolled": 15,
+      "seatsEnrolled": 16,
       "instructors": [
         "Lobanov-Rostovsky, S"
       ],
@@ -5302,7 +5302,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 18,
-      "seatsEnrolled": 4,
+      "seatsEnrolled": 5,
       "instructors": [
         "Davidson, A"
       ],
@@ -5366,7 +5366,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 18,
-      "seatsEnrolled": 14,
+      "seatsEnrolled": 15,
       "instructors": [
         "Scanlon, A"
       ],
@@ -5463,7 +5463,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 18,
-      "seatsEnrolled": 15,
+      "seatsEnrolled": 16,
       "instructors": [
         "Grace, A"
       ],
@@ -5777,7 +5777,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 5,
+      "seatsEnrolled": 6,
       "instructors": [
         "Fernando, K"
       ],
@@ -6111,7 +6111,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 30,
-      "seatsEnrolled": 27,
+      "seatsEnrolled": 26,
       "instructors": [
         "Heindel, R"
       ],
@@ -6227,7 +6227,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 24,
-      "seatsEnrolled": 24,
+      "seatsEnrolled": 25,
       "instructors": [
         "Gray, R"
       ],
@@ -6259,7 +6259,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 16,
-      "seatsEnrolled": 16,
+      "seatsEnrolled": 15,
       "instructors": [
         "Shakya, K"
       ],
@@ -6376,7 +6376,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 12,
+      "seatsEnrolled": 11,
       "instructors": [
         "Jones, C"
       ],
@@ -6554,7 +6554,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 17,
+      "seatsEnrolled": 18,
       "instructors": [
         "Franco, R"
       ],
@@ -6618,7 +6618,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 19,
+      "seatsEnrolled": 18,
       "instructors": [
         "Ehrenfreund, M"
       ],
@@ -6717,7 +6717,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 19,
+      "seatsEnrolled": 21,
       "instructors": [
         "McNair, G"
       ],
@@ -6782,7 +6782,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 15,
+      "seatsEnrolled": 16,
       "instructors": [
         "Buxton, H"
       ],
@@ -6846,7 +6846,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 25,
+      "seatsEnrolled": 24,
       "instructors": [
         "Kilic-Schubel, N"
       ],
@@ -6910,7 +6910,7 @@
       "credits": 5,
       "permission": "PI",
       "seatLimit": 15,
-      "seatsEnrolled": 8,
+      "seatsEnrolled": 9,
       "instructors": [
         "Volz, S"
       ],
@@ -7554,7 +7554,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 19,
+      "seatsEnrolled": 20,
       "instructors": [
         "Gee, M"
       ],
@@ -8001,7 +8001,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 14,
+      "seatsEnrolled": 15,
       "instructors": [
         "Snipes, M",
         "Gee, M"
@@ -8165,7 +8165,7 @@
       "courseCode": "STAT 306",
       "title": "Topics Stats:Multivar Sport An",
       "credits": 4,
-      "permission": null,
+      "permission": "PI",
       "seatLimit": 20,
       "seatsEnrolled": null,
       "instructors": [
@@ -9233,7 +9233,7 @@
       "credits": 6,
       "permission": "PI",
       "seatLimit": 15,
-      "seatsEnrolled": 14,
+      "seatsEnrolled": 13,
       "instructors": [
         "McGavran, J"
       ],
@@ -9267,7 +9267,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 10,
+      "seatsEnrolled": 11,
       "instructors": [
         "McGavran, J"
       ],
@@ -9332,7 +9332,7 @@
       "credits": 6,
       "permission": "PI",
       "seatLimit": 18,
-      "seatsEnrolled": 17,
+      "seatsEnrolled": 16,
       "instructors": [
         "Sierra, M"
       ],
@@ -9414,7 +9414,7 @@
       "credits": 6,
       "permission": "PI",
       "seatLimit": 18,
-      "seatsEnrolled": 18,
+      "seatsEnrolled": 19,
       "instructors": [
         "Couso Diaz, S"
       ],
@@ -9721,7 +9721,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 11,
+      "seatsEnrolled": 12,
       "instructors": [
         "Feller, R"
       ],
@@ -15077,7 +15077,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 8,
-      "seatsEnrolled": 8,
+      "seatsEnrolled": 9,
       "instructors": [
         "Engell, A"
       ],
@@ -15194,7 +15194,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 13,
+      "seatsEnrolled": 12,
       "instructors": [
         "Lottenbach, H"
       ],
@@ -15259,7 +15259,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 24,
+      "seatsEnrolled": 25,
       "instructors": [
         "Lloyd, R"
       ],
@@ -15292,7 +15292,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 24,
+      "seatsEnrolled": 23,
       "instructors": [
         "Lloyd, R"
       ],
@@ -15324,7 +15324,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 14,
+      "seatsEnrolled": 15,
       "instructors": [
         "Lottenbach, H"
       ],
@@ -15633,7 +15633,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 48,
-      "seatsEnrolled": 25,
+      "seatsEnrolled": 26,
       "instructors": [
         "Wade, M",
         "Giblin, T"
@@ -15667,7 +15667,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 28,
-      "seatsEnrolled": 28,
+      "seatsEnrolled": 27,
       "instructors": [
         "Holdener, E"
       ],
@@ -15763,7 +15763,7 @@
       "credits": 2,
       "permission": "PI",
       "seatLimit": 12,
-      "seatsEnrolled": 6,
+      "seatsEnrolled": 7,
       "instructors": [
         "Loveland, G"
       ],
@@ -15889,7 +15889,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 24,
-      "seatsEnrolled": 14,
+      "seatsEnrolled": 15,
       "instructors": [
         "Sullivan, T"
       ],
@@ -15999,7 +15999,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 16,
-      "seatsEnrolled": 9,
+      "seatsEnrolled": 10,
       "instructors": [
         "Schumacher, B"
       ],
@@ -16032,7 +16032,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 16,
-      "seatsEnrolled": 9,
+      "seatsEnrolled": 10,
       "instructors": [
         "Reinhard, A"
       ],
@@ -16065,7 +16065,7 @@
       "credits": 2,
       "permission": null,
       "seatLimit": 18,
-      "seatsEnrolled": 8,
+      "seatsEnrolled": 10,
       "instructors": [
         "Peiris, F",
         "Reinhard, A"
@@ -16097,7 +16097,7 @@
       "credits": 2,
       "permission": null,
       "seatLimit": 18,
-      "seatsEnrolled": 6,
+      "seatsEnrolled": 7,
       "instructors": [
         "Peiris, F",
         "Reinhard, A"
@@ -16213,7 +16213,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 18,
-      "seatsEnrolled": 18,
+      "seatsEnrolled": 19,
       "instructors": [
         "Baumann, F"
       ],
@@ -16334,7 +16334,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 30,
-      "seatsEnrolled": 12,
+      "seatsEnrolled": 13,
       "instructors": [
         "Puerzer, C"
       ],
@@ -16367,7 +16367,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 25,
+      "seatsEnrolled": 23,
       "instructors": [
         "Spiekerman, T"
       ],
@@ -16806,7 +16806,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 35,
-      "seatsEnrolled": 26,
+      "seatsEnrolled": 28,
       "instructors": [
         "Dickens, L"
       ],
@@ -16872,7 +16872,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 35,
-      "seatsEnrolled": 34,
+      "seatsEnrolled": 35,
       "instructors": [
         "Dickens, L"
       ],
@@ -16905,7 +16905,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 15,
-      "seatsEnrolled": 10,
+      "seatsEnrolled": 11,
       "instructors": [
         "Krieg, D"
       ],
@@ -16937,7 +16937,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 20,
+      "seatsEnrolled": 19,
       "instructors": [
         "Payne, T"
       ],
@@ -16970,7 +16970,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 20,
-      "seatsEnrolled": 22,
+      "seatsEnrolled": 21,
       "instructors": [
         "Aggarwal, A"
       ],
@@ -17003,7 +17003,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 20,
-      "seatsEnrolled": 3,
+      "seatsEnrolled": 9,
       "instructors": [
         "Aggarwal, A"
       ],
@@ -17036,7 +17036,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 20,
-      "seatsEnrolled": 19,
+      "seatsEnrolled": 20,
       "instructors": [
         "Jones, C"
       ],
@@ -17069,7 +17069,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 20,
+      "seatsEnrolled": 21,
       "instructors": [
         "Ewell, P"
       ],
@@ -17102,7 +17102,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 21,
+      "seatsEnrolled": 22,
       "instructors": [
         "Stevenson, M"
       ],
@@ -17233,7 +17233,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 15,
-      "seatsEnrolled": 16,
+      "seatsEnrolled": 15,
       "instructors": [
         "Engell, A"
       ],
@@ -17297,7 +17297,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 15,
+      "seatsEnrolled": 14,
       "instructors": [
         "Payne, T"
       ],
@@ -17424,7 +17424,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 8,
+      "seatsEnrolled": 7,
       "instructors": [
         "Jones, C"
       ],
@@ -17455,7 +17455,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 35,
-      "seatsEnrolled": 1,
+      "seatsEnrolled": 2,
       "instructors": [
         "Krieg, D"
       ],
@@ -17539,7 +17539,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 10,
-      "seatsEnrolled": 2,
+      "seatsEnrolled": 3,
       "instructors": [
         "Murnen, S"
       ],
@@ -17625,7 +17625,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 18,
+      "seatsEnrolled": 19,
       "instructors": [
         "Brennan, J"
       ],
@@ -17786,7 +17786,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 15,
+      "seatsEnrolled": 16,
       "instructors": [
         "Maldonado Rivera, D"
       ],
@@ -17942,7 +17942,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 12,
-      "seatsEnrolled": 14,
+      "seatsEnrolled": 15,
       "instructors": [
         "Maldonado Rivera, D"
       ],
@@ -18089,7 +18089,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 12,
-      "seatsEnrolled": 12,
+      "seatsEnrolled": 11,
       "instructors": [
         "McCarthy, G"
       ],
@@ -18122,7 +18122,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 10,
+      "seatsEnrolled": 9,
       "instructors": [
         "Jones, C"
       ],
@@ -18155,7 +18155,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 10,
+      "seatsEnrolled": 11,
       "instructors": [
         "Raza, S"
       ],
@@ -18188,7 +18188,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 16,
-      "seatsEnrolled": 15,
+      "seatsEnrolled": 14,
       "instructors": [
         "Kohlman, M"
       ],
@@ -18285,7 +18285,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 6,
+      "seatsEnrolled": 7,
       "instructors": [
         "Raza, S"
       ],
