@@ -1,280 +1,280 @@
 {
   "schemaVersion": 1,
   "term": "spring-2027",
-  "importedAt": "2026-12-10T01:51:34.110Z",
+  "importedAt": "2026-12-11T04:53:03.462Z",
   "sources": {
     "schedule": {
       "url": "https://registrar.kenyon.edu/jan27_dept.htm",
-      "retrievedAt": "2026-12-10T01:51:09.127Z"
+      "retrievedAt": "2026-12-11T04:52:39.042Z"
     },
     "catalogIndex": {
       "url": "https://www.kenyon.edu/offices-and-services/registrar/kenyon-college-course-catalog/course-offerings/",
-      "retrievedAt": "2026-12-10T01:51:14.063Z"
+      "retrievedAt": "2026-12-11T04:52:43.401Z"
     },
     "catalogPages": [
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/african-diaspora-studies/courses-in-african-diaspora-studies/",
-        "retrievedAt": "2026-12-10T01:51:14.645Z",
+        "retrievedAt": "2026-12-11T04:52:43.633Z",
         "courseCount": 5
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/american-studies/academic-program-and-requirements/courses-in-american-studies/",
-        "retrievedAt": "2026-12-10T01:51:17.545Z",
+        "retrievedAt": "2026-12-11T04:52:46.324Z",
         "courseCount": 22
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/anthropology/academic-program-requirements/courses-in-anthropology/",
-        "retrievedAt": "2026-12-10T01:51:17.526Z",
+        "retrievedAt": "2026-12-11T04:52:45.911Z",
         "courseCount": 37
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/art-history/academic-program-requirements/courses-in-art-history/",
-        "retrievedAt": "2026-12-10T01:51:20.190Z",
+        "retrievedAt": "2026-12-11T04:52:48.548Z",
         "courseCount": 34
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/asian-and-middle-east-studies/academic-program-requirements/courses-in-asian-and-middle-east-studies/",
-        "retrievedAt": "2026-12-10T01:51:14.794Z",
+        "retrievedAt": "2026-12-11T04:52:43.875Z",
         "courseCount": 8
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/biology/academic-program-requirements/courses-in-biology/",
-        "retrievedAt": "2026-12-10T01:51:15.202Z",
+        "retrievedAt": "2026-12-11T04:52:44.502Z",
         "courseCount": 47
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/chemistry/academic-program-requirements/courses-in-chemistry/",
-        "retrievedAt": "2026-12-10T01:51:15.604Z",
+        "retrievedAt": "2026-12-11T04:52:44.931Z",
         "courseCount": 26
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/classics/academic-program-requirements/",
-        "retrievedAt": "2026-12-10T01:51:15.708Z",
+        "retrievedAt": "2026-12-11T04:52:45.065Z",
         "courseCount": 0
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/classics/academic-program-requirements/courses/",
-        "retrievedAt": "2026-12-10T01:51:19.804Z",
+        "retrievedAt": "2026-12-11T04:52:49.716Z",
         "courseCount": 17
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/classics/academic-program-requirements/courses-in-latin/",
-        "retrievedAt": "2026-12-10T01:51:19.869Z",
+        "retrievedAt": "2026-12-11T04:52:50.172Z",
         "courseCount": 7
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/classics/academic-program-requirements/courses-in-greek/",
-        "retrievedAt": "2026-12-10T01:51:19.953Z",
+        "retrievedAt": "2026-12-11T04:52:49.893Z",
         "courseCount": 10
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/computing/academic-program-requirements/courses-in-computing/",
-        "retrievedAt": "2026-12-10T01:51:15.850Z",
+        "retrievedAt": "2026-12-11T04:52:45.287Z",
         "courseCount": 9
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/dance-drama-film/academic-program-requirements/",
-        "retrievedAt": "2026-12-10T01:51:15.952Z",
+        "retrievedAt": "2026-12-11T04:52:45.417Z",
         "courseCount": 0
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/dance-drama-film/academic-program-requirements/courses-in-dance/",
-        "retrievedAt": "2026-12-10T01:51:20.038Z",
+        "retrievedAt": "2026-12-11T04:52:49.986Z",
         "courseCount": 21
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/dance-drama-film/academic-program-requirements/courses-in-drama/",
-        "retrievedAt": "2026-12-10T01:51:20.202Z",
+        "retrievedAt": "2026-12-11T04:52:50.264Z",
         "courseCount": 27
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/dance-drama-film/academic-program-requirements/courses-in-film/",
-        "retrievedAt": "2026-12-10T01:51:20.231Z",
+        "retrievedAt": "2026-12-11T04:52:50.243Z",
         "courseCount": 20
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/dance-drama-film/academic-program-requirements/courses-in-production/",
-        "retrievedAt": "2026-12-10T01:51:20.334Z",
+        "retrievedAt": "2026-12-11T04:52:50.338Z",
         "courseCount": 3
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/economics/academic-program-requirements/courses-in-economics/",
-        "retrievedAt": "2026-12-10T01:51:16.220Z",
+        "retrievedAt": "2026-12-11T04:52:45.734Z",
         "courseCount": 40
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/english/academic-program-requirements/courses-in-english/",
-        "retrievedAt": "2026-12-10T01:51:16.739Z",
+        "retrievedAt": "2026-12-11T04:52:46.355Z",
         "courseCount": 121
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/environmental-studies/academic-program-requirements/courses-in-environmental-studies/",
-        "retrievedAt": "2026-12-10T01:51:16.958Z",
+        "retrievedAt": "2026-12-11T04:52:46.199Z",
         "courseCount": 15
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/experiential-learning/",
-        "retrievedAt": "2026-12-10T01:51:17.102Z",
+        "retrievedAt": "2026-12-11T04:52:46.395Z",
         "courseCount": 2
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/gender-sexuality-studies/academic-program-requirements/course-in-gender-sexuality-studies/",
-        "retrievedAt": "2026-12-10T01:51:17.352Z",
+        "retrievedAt": "2026-12-11T04:52:46.583Z",
         "courseCount": 14
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/history/academic-program-requirements/courses-in-history/",
-        "retrievedAt": "2026-12-10T01:51:18.274Z",
+        "retrievedAt": "2026-12-11T04:52:47.661Z",
         "courseCount": 113
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/integrated-program-in-humane-studies/academic-program-requirements/courses-in-integrated-program-in-humane-studies/",
-        "retrievedAt": "2026-12-10T01:51:17.689Z",
+        "retrievedAt": "2026-12-11T04:52:46.574Z",
         "courseCount": 5
       },
       {
         "url": "https://www.kenyon.edu/offices-and-services/registrar/kenyon-college-course-catalog/interdisciplinary-courses/",
-        "retrievedAt": "2026-12-10T01:51:17.707Z",
+        "retrievedAt": "2026-12-11T04:52:46.752Z",
         "courseCount": 16
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/international-studies/academic-program-requirements/courses-in-international-studies/",
-        "retrievedAt": "2026-12-10T01:51:17.855Z",
+        "retrievedAt": "2026-12-11T04:52:46.903Z",
         "courseCount": 6
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/islamic-civilizations-cultures/courses-islamic-civilizations-cultures/",
-        "retrievedAt": "2026-12-10T01:51:17.851Z",
+        "retrievedAt": "2026-12-11T04:52:46.921Z",
         "courseCount": 0
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/latine-studies/academic-program-requirements/course-listings-in-latine-studies/",
-        "retrievedAt": "2026-12-10T01:51:17.994Z",
+        "retrievedAt": "2026-12-11T04:52:47.109Z",
         "courseCount": 0
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/law-society/academic-program-requirements/courses-in-law-society/",
-        "retrievedAt": "2026-12-10T01:51:18.020Z",
+        "retrievedAt": "2026-12-11T04:52:47.131Z",
         "courseCount": 6
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/mathematics-statistics/academic-program-requirements/",
-        "retrievedAt": "2026-12-10T01:51:18.105Z",
+        "retrievedAt": "2026-12-11T04:52:47.341Z",
         "courseCount": 0
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/mathematics-statistics/academic-program-requirements/courses-in-mathematics/",
-        "retrievedAt": "2026-12-10T01:51:20.474Z",
+        "retrievedAt": "2026-12-11T04:52:51.404Z",
         "courseCount": 35
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/mathematics-statistics/academic-program-requirements/courses-in-statistics/",
-        "retrievedAt": "2026-12-10T01:51:20.374Z",
+        "retrievedAt": "2026-12-11T04:52:51.312Z",
         "courseCount": 9
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/modern-languages-literatures/academic-program-requirements/",
-        "retrievedAt": "2026-12-10T01:51:18.127Z",
+        "retrievedAt": "2026-12-11T04:52:47.256Z",
         "courseCount": 0
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/modern-languages-literatures/academic-program-requirements/courses-in-american-sign-language/",
-        "retrievedAt": "2026-12-10T01:51:20.465Z",
+        "retrievedAt": "2026-12-11T04:52:50.461Z",
         "courseCount": 2
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/modern-languages-literatures/academic-program-requirements/courses-in-arabic/",
-        "retrievedAt": "2026-12-10T01:51:20.557Z",
+        "retrievedAt": "2026-12-11T04:52:50.516Z",
         "courseCount": 12
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/modern-languages-literatures/academic-program-requirements/courses-in-chinese/",
-        "retrievedAt": "2026-12-10T01:51:20.610Z",
+        "retrievedAt": "2026-12-11T04:52:50.552Z",
         "courseCount": 13
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/modern-languages-literatures/academic-program-requirements/courses-in-french/",
-        "retrievedAt": "2026-12-10T01:51:20.645Z",
+        "retrievedAt": "2026-12-11T04:52:50.737Z",
         "courseCount": 23
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/modern-languages-literatures/academic-program-requirements/courses-in-german/",
-        "retrievedAt": "2026-12-10T01:51:20.751Z",
+        "retrievedAt": "2026-12-11T04:52:50.811Z",
         "courseCount": 19
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/modern-languages-literatures/academic-program-requirements/courses-in-italian/",
-        "retrievedAt": "2026-12-10T01:51:20.777Z",
+        "retrievedAt": "2026-12-11T04:52:50.730Z",
         "courseCount": 9
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/modern-languages-literatures/academic-program-requirements/courses-in-japanese/",
-        "retrievedAt": "2026-12-10T01:51:20.783Z",
+        "retrievedAt": "2026-12-11T04:52:50.949Z",
         "courseCount": 12
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/modern-languages-literatures/academic-program-requirements/courses-in-russian/",
-        "retrievedAt": "2026-12-10T01:51:20.973Z",
+        "retrievedAt": "2026-12-11T04:52:51.075Z",
         "courseCount": 16
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/modern-languages-literatures/academic-program-requirements/courses-in-spanish/",
-        "retrievedAt": "2026-12-10T01:51:21.065Z",
+        "retrievedAt": "2026-12-11T04:52:51.202Z",
         "courseCount": 36
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/modern-languages-literatures/academic-program-requirements/courses-in-mll/",
-        "retrievedAt": "2026-12-10T01:51:20.959Z",
+        "retrievedAt": "2026-12-11T04:52:51.140Z",
         "courseCount": 7
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/music/academic-program-requirements/courses-in-music/",
-        "retrievedAt": "2026-12-10T01:51:34.052Z",
+        "retrievedAt": "2026-12-11T04:53:03.413Z",
         "courseCount": 159
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/neuroscience/academic-program-requirements/courses-in-neuroscience/",
-        "retrievedAt": "2026-12-10T01:51:18.725Z",
+        "retrievedAt": "2026-12-11T04:52:48.152Z",
         "courseCount": 24
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/philosophy/academic-program-requirements/courses-in-philosophy/",
-        "retrievedAt": "2026-12-10T01:51:18.675Z",
+        "retrievedAt": "2026-12-11T04:52:48.467Z",
         "courseCount": 46
       },
       {
         "url": "https://www.kenyon.edu/offices-and-services/registrar/kenyon-college-course-catalog/physical-education-and-health-studies/",
-        "retrievedAt": "2026-12-10T01:51:18.818Z",
+        "retrievedAt": "2026-12-11T04:52:48.635Z",
         "courseCount": 13
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/physics/academic-program-requirements/courses-in-physics/",
-        "retrievedAt": "2026-12-10T01:51:18.936Z",
+        "retrievedAt": "2026-12-11T04:52:49.038Z",
         "courseCount": 42
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/political-science/academic-program-requirements/courses-in-political-science/",
-        "retrievedAt": "2026-12-10T01:51:19.152Z",
+        "retrievedAt": "2026-12-11T04:52:49.297Z",
         "courseCount": 62
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/psychology/academic-program-requirements/courses-in-psychology/",
-        "retrievedAt": "2026-12-10T01:51:19.298Z",
+        "retrievedAt": "2026-12-11T04:52:49.141Z",
         "courseCount": 40
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/religious-studies/academic-program-requirements/courses-in-religious-studies/",
-        "retrievedAt": "2026-12-10T01:51:19.394Z",
+        "retrievedAt": "2026-12-11T04:52:49.486Z",
         "courseCount": 47
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/sociology/academic-program-requirements/courses-in-sociology/",
-        "retrievedAt": "2026-12-10T01:51:19.718Z",
+        "retrievedAt": "2026-12-11T04:52:49.747Z",
         "courseCount": 57
       },
       {
         "url": "https://www.kenyon.edu/academics/departments-and-majors/studio-art/academic-program-requirements/courses-in-studio-art/",
-        "retrievedAt": "2026-12-10T01:51:19.646Z",
+        "retrievedAt": "2026-12-11T04:52:49.730Z",
         "courseCount": 31
       }
     ]
