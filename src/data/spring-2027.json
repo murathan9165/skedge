@@ -4,7 +4,7 @@
     "id": "spring-2027",
     "label": "Spring 2027"
   },
-  "importedAt": "2026-12-12T04:40:07.314Z",
+  "importedAt": "2026-12-15T09:00:46.564Z",
   "sections": [
     {
       "crn": "10369",
@@ -295,7 +295,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 24,
-      "seatsEnrolled": 14,
+      "seatsEnrolled": 13,
       "instructors": [
         "Hardy, B"
       ],
@@ -5143,7 +5143,7 @@
       "courseCode": "ENGL 201",
       "title": "Introduction to Poetry Writing",
       "credits": 4,
-      "permission": null,
+      "permission": "PI",
       "seatLimit": 15,
       "seatsEnrolled": 15,
       "instructors": [
@@ -6522,7 +6522,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 20,
-      "seatsEnrolled": 18,
+      "seatsEnrolled": 17,
       "instructors": [
         "Coulibaly, S"
       ],
@@ -8695,7 +8695,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 18,
-      "seatsEnrolled": 12,
+      "seatsEnrolled": 11,
       "instructors": [
         "Dairon, P"
       ],
@@ -9649,7 +9649,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 12,
+      "seatsEnrolled": 11,
       "instructors": [
         "Sanders, R"
       ],
@@ -16873,7 +16873,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 35,
-      "seatsEnrolled": 35,
+      "seatsEnrolled": 34,
       "instructors": [
         "Dickens, L"
       ],
