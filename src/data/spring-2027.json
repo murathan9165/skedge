@@ -4,7 +4,7 @@
     "id": "spring-2027",
     "label": "Spring 2027"
   },
-  "importedAt": "2026-12-15T09:00:46.564Z",
+  "importedAt": "2026-12-16T05:18:50.323Z",
   "sections": [
     {
       "crn": "10369",
@@ -2648,7 +2648,7 @@
       "seatLimit": 15,
       "seatsEnrolled": 16,
       "instructors": [
-        "Oliveira, L"
+        "Garcia, S"
       ],
       "meetingStatus": "scheduled",
       "meetings": [
@@ -2836,7 +2836,7 @@
       "seatLimit": 14,
       "seatsEnrolled": 15,
       "instructors": [
-        "Deifel, N"
+        "Oliveira, L"
       ],
       "meetingStatus": "scheduled",
       "meetings": [
@@ -2867,7 +2867,7 @@
       "seatLimit": 14,
       "seatsEnrolled": 5,
       "instructors": [
-        "Dr. Staff"
+        "Deifel, N"
       ],
       "meetingStatus": "scheduled",
       "meetings": [
