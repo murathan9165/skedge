@@ -4,7 +4,7 @@
     "id": "spring-2027",
     "label": "Spring 2027"
   },
-  "importedAt": "2026-12-16T05:18:50.323Z",
+  "importedAt": "2026-12-16T20:29:31.917Z",
   "sections": [
     {
       "crn": "10369",
@@ -29,7 +29,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "ODEN200"
         }
       ],
       "prerequisite": {
@@ -61,7 +61,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "CHL300"
         }
       ],
       "prerequisite": {
@@ -93,7 +93,7 @@
           ],
           "startTime": "19:00",
           "endTime": "20:20",
-          "room": ""
+          "room": "ODEN110"
         }
       ],
       "prerequisite": {
@@ -123,7 +123,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "TMB5"
         }
       ],
       "prerequisite": {
@@ -155,7 +155,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "GAL101"
         }
       ],
       "prerequisite": {
@@ -186,7 +186,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "GAL102"
         }
       ],
       "prerequisite": {
@@ -216,7 +216,7 @@
           ],
           "startTime": "08:40",
           "endTime": "10:00",
-          "room": ""
+          "room": "ODEN300"
         }
       ],
       "prerequisite": {
@@ -247,7 +247,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "OCOSEM"
         }
       ],
       "prerequisite": {
@@ -278,7 +278,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "TMB5"
         }
       ],
       "prerequisite": {
@@ -309,7 +309,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "ODEN130"
         }
       ],
       "prerequisite": {
@@ -342,7 +342,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "ODEN130"
         }
       ],
       "prerequisite": {
@@ -375,7 +375,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "PLM200"
         }
       ],
       "prerequisite": {
@@ -407,7 +407,7 @@
           ],
           "startTime": "08:40",
           "endTime": "10:00",
-          "room": ""
+          "room": "OCOSEM"
         }
       ],
       "prerequisite": {
@@ -439,7 +439,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "TRL101"
         }
       ],
       "prerequisite": {
@@ -472,7 +472,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "PLM200"
         }
       ],
       "prerequisite": {
@@ -505,7 +505,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "PLM200"
         }
       ],
       "prerequisite": {
@@ -538,7 +538,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "ODEN130"
         }
       ],
       "prerequisite": {
@@ -569,7 +569,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "TMB4"
         }
       ],
       "prerequisite": {
@@ -601,7 +601,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "ODEN130"
         }
       ],
       "prerequisite": {
@@ -632,7 +632,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "ODEN100"
         }
       ],
       "prerequisite": {
@@ -662,7 +662,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "PLM200"
         }
       ],
       "prerequisite": {
@@ -694,7 +694,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "OCOSEM"
         }
       ],
       "prerequisite": {
@@ -725,7 +725,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "ODEN130"
         }
       ],
       "prerequisite": {
@@ -756,7 +756,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "ODEN130"
         }
       ],
       "prerequisite": {
@@ -811,7 +811,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:00",
-          "room": ""
+          "room": "GAL101"
         }
       ],
       "prerequisite": {
@@ -844,7 +844,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "GAL001"
         }
       ],
       "prerequisite": {
@@ -876,7 +876,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:30",
-          "room": ""
+          "room": "GAL001"
         }
       ],
       "prerequisite": {
@@ -909,7 +909,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "GAL001"
         }
       ],
       "prerequisite": {
@@ -942,7 +942,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "GAL101"
         }
       ],
       "prerequisite": {
@@ -974,7 +974,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "GAL101"
         }
       ],
       "prerequisite": {
@@ -1004,7 +1004,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "GAL001"
         }
       ],
       "prerequisite": {
@@ -1033,7 +1033,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "GAL102"
         }
       ],
       "prerequisite": {
@@ -1064,7 +1064,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "GAL102"
         }
       ],
       "prerequisite": {
@@ -1119,7 +1119,7 @@
           ],
           "startTime": "09:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "HSA302"
         }
       ],
       "prerequisite": {
@@ -1151,7 +1151,7 @@
           ],
           "startTime": "08:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "HSA114"
         }
       ],
       "prerequisite": {
@@ -1183,7 +1183,7 @@
           ],
           "startTime": "08:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "HSA316"
         }
       ],
       "prerequisite": {
@@ -1216,7 +1216,7 @@
           ],
           "startTime": "10:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "HSA206"
         }
       ],
       "prerequisite": {
@@ -1247,7 +1247,7 @@
           ],
           "startTime": "09:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "HSA203"
         }
       ],
       "prerequisite": {
@@ -1278,7 +1278,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "HSA316"
         }
       ],
       "prerequisite": {
@@ -1308,7 +1308,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HSA114"
         }
       ],
       "prerequisite": {
@@ -1340,7 +1340,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HSA107"
         }
       ],
       "prerequisite": {
@@ -1372,7 +1372,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HSA302"
         }
       ],
       "prerequisite": {
@@ -1405,7 +1405,7 @@
           ],
           "startTime": "10:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "HSA301"
         }
       ],
       "prerequisite": {
@@ -1438,7 +1438,7 @@
           ],
           "startTime": "13:10",
           "endTime": "15:00",
-          "room": ""
+          "room": "HSA301"
         }
       ],
       "prerequisite": {
@@ -1469,7 +1469,7 @@
           ],
           "startTime": "12:10",
           "endTime": "14:00",
-          "room": ""
+          "room": "HSA206"
         }
       ],
       "prerequisite": {
@@ -1500,7 +1500,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "HSA101"
         }
       ],
       "prerequisite": {
@@ -1533,7 +1533,7 @@
           ],
           "startTime": "15:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HSA220"
         }
       ],
       "prerequisite": {
@@ -1564,7 +1564,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "HSA220"
         }
       ],
       "prerequisite": {
@@ -1595,7 +1595,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "ODEN200"
         }
       ],
       "prerequisite": {
@@ -1626,7 +1626,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "ODEN200"
         }
       ],
       "prerequisite": {
@@ -1659,7 +1659,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "ODEN120"
         }
       ],
       "prerequisite": {
@@ -1690,7 +1690,7 @@
           ],
           "startTime": "08:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "HIG109"
         }
       ],
       "prerequisite": {
@@ -1721,7 +1721,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HIG109"
         }
       ],
       "prerequisite": {
@@ -1752,7 +1752,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HIG120"
         }
       ],
       "prerequisite": {
@@ -1783,7 +1783,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HIG109"
         }
       ],
       "prerequisite": {
@@ -1814,7 +1814,7 @@
           ],
           "startTime": "08:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "HIG109"
         }
       ],
       "prerequisite": {
@@ -1845,7 +1845,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HIG109"
         }
       ],
       "prerequisite": {
@@ -1876,7 +1876,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HIG120"
         }
       ],
       "prerequisite": {
@@ -1940,7 +1940,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:00",
-          "room": ""
+          "room": "TOM101"
         }
       ],
       "prerequisite": {
@@ -1973,7 +1973,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "HAYES109"
         }
       ],
       "prerequisite": {
@@ -2006,7 +2006,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "HIGAUD"
         }
       ],
       "prerequisite": {
@@ -2039,7 +2039,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "SMA215"
         }
       ],
       "prerequisite": {
@@ -2070,7 +2070,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HIG320"
         }
       ],
       "prerequisite": {
@@ -2103,7 +2103,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "TOM103"
         }
       ],
       "prerequisite": {
@@ -2135,7 +2135,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "HAYES109"
         }
       ],
       "prerequisite": {
@@ -2166,7 +2166,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HIG309"
         }
       ],
       "prerequisite": {
@@ -2199,7 +2199,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "TOM103"
         }
       ],
       "prerequisite": {
@@ -2230,7 +2230,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "FSH104"
         }
       ],
       "prerequisite": {
@@ -2262,7 +2262,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "FSH103"
         }
       ],
       "prerequisite": {
@@ -2293,7 +2293,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "SMA308"
         }
       ],
       "prerequisite": {
@@ -2325,7 +2325,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:30",
-          "room": ""
+          "room": "TOM101"
         }
       ],
       "prerequisite": {
@@ -2356,7 +2356,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HIG221"
         }
       ],
       "prerequisite": {
@@ -2385,7 +2385,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HIG322"
         }
       ],
       "prerequisite": {
@@ -2415,7 +2415,7 @@
           ],
           "startTime": "08:40",
           "endTime": "10:00",
-          "room": ""
+          "room": "ODEN100"
         }
       ],
       "prerequisite": {
@@ -2468,7 +2468,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "FSH103"
         }
       ],
       "prerequisite": {
@@ -2501,7 +2501,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "TOM101"
         }
       ],
       "prerequisite": {
@@ -2534,7 +2534,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "TOM101"
         }
       ],
       "prerequisite": {
@@ -2565,7 +2565,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "TOM103"
         }
       ],
       "prerequisite": {
@@ -2596,7 +2596,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "TOM103"
         }
       ],
       "prerequisite": {
@@ -2627,7 +2627,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "TOM103"
         }
       ],
       "prerequisite": {
@@ -2658,7 +2658,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "TOM103"
         }
       ],
       "prerequisite": {
@@ -2689,7 +2689,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "TOM103"
         }
       ],
       "prerequisite": {
@@ -2721,7 +2721,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:30",
-          "room": ""
+          "room": "HAYES311"
         }
       ],
       "prerequisite": {
@@ -2753,7 +2753,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "HAYES311"
         }
       ],
       "prerequisite": {
@@ -2784,7 +2784,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "TOM207"
         }
       ],
       "prerequisite": {
@@ -2815,7 +2815,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "TOM207"
         }
       ],
       "prerequisite": {
@@ -2846,7 +2846,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "TOM207"
         }
       ],
       "prerequisite": {
@@ -2877,7 +2877,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "TOM207"
         }
       ],
       "prerequisite": {
@@ -2910,7 +2910,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "TOM101"
         }
       ],
       "prerequisite": {
@@ -2942,7 +2942,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "TOM103"
         }
       ],
       "prerequisite": {
@@ -2973,7 +2973,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "TOM206"
         }
       ],
       "prerequisite": {
@@ -3004,7 +3004,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "TOM206"
         }
       ],
       "prerequisite": {
@@ -3101,7 +3101,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "SMA215"
         }
       ],
       "prerequisite": {
@@ -3133,7 +3133,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "TOM101"
         }
       ],
       "prerequisite": {
@@ -3165,7 +3165,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "TOM101"
         }
       ],
       "prerequisite": {
@@ -3197,7 +3197,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "ASC120"
         }
       ],
       "prerequisite": {
@@ -3250,7 +3250,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:00",
-          "room": ""
+          "room": "ASC120"
         }
       ],
       "prerequisite": {
@@ -3283,7 +3283,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:00",
-          "room": ""
+          "room": "ASC114"
         }
       ],
       "prerequisite": {
@@ -3313,7 +3313,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "ASC120"
         }
       ],
       "prerequisite": {
@@ -3344,7 +3344,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "ASC326"
         }
       ],
       "prerequisite": {
@@ -3377,7 +3377,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "ASC326"
         }
       ],
       "prerequisite": {
@@ -3410,7 +3410,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "ASC114"
         }
       ],
       "prerequisite": {
@@ -3440,7 +3440,7 @@
           ],
           "startTime": "08:40",
           "endTime": "10:00",
-          "room": ""
+          "room": "ASC120"
         }
       ],
       "prerequisite": {
@@ -3470,7 +3470,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:30",
-          "room": ""
+          "room": "CHL300"
         }
       ],
       "prerequisite": {
@@ -3502,7 +3502,7 @@
           ],
           "startTime": "08:40",
           "endTime": "10:00",
-          "room": ""
+          "room": "CHL300"
         }
       ],
       "prerequisite": {
@@ -3535,7 +3535,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "GAL101"
         }
       ],
       "prerequisite": {
@@ -3565,7 +3565,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "HAYES311"
         }
       ],
       "prerequisite": {
@@ -3595,7 +3595,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "GAL101"
         }
       ],
       "prerequisite": {
@@ -3627,7 +3627,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:30",
-          "room": ""
+          "room": "CHL320"
         }
       ],
       "prerequisite": {
@@ -3659,7 +3659,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:30",
-          "room": ""
+          "room": "DAN100"
         }
       ],
       "prerequisite": {
@@ -3691,7 +3691,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "DAN100"
         }
       ],
       "prerequisite": {
@@ -3723,7 +3723,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "LOWRY237"
         }
       ],
       "prerequisite": {
@@ -3755,7 +3755,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "LOWRY237"
         }
       ],
       "prerequisite": {
@@ -3787,7 +3787,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "DAN100"
         }
       ],
       "prerequisite": {
@@ -3819,7 +3819,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "DAN100"
         }
       ],
       "prerequisite": {
@@ -3851,7 +3851,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "PRC210"
         }
       ],
       "prerequisite": {
@@ -3884,7 +3884,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "DAN100"
         }
       ],
       "prerequisite": {
@@ -3957,7 +3957,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "BOL200"
         }
       ],
       "prerequisite": {
@@ -3988,7 +3988,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "ODEN200"
         }
       ],
       "prerequisite": {
@@ -4020,7 +4020,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "HILTHR"
         }
       ],
       "prerequisite": {
@@ -4052,7 +4052,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "BOL200"
         }
       ],
       "prerequisite": {
@@ -4085,7 +4085,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "BOL200"
         }
       ],
       "prerequisite": {
@@ -4116,7 +4116,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HILLTHR"
         }
       ],
       "prerequisite": {
@@ -4146,7 +4146,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "HILTHR"
         }
       ],
       "prerequisite": {
@@ -4178,7 +4178,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "LOWRYTHR"
         }
       ],
       "prerequisite": {
@@ -4210,7 +4210,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "BOL200"
         }
       ],
       "prerequisite": {
@@ -4241,7 +4241,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "SMA308"
         }
       ],
       "prerequisite": {
@@ -4273,7 +4273,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "HSA206"
         }
       ],
       "prerequisite": {
@@ -4304,7 +4304,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "CHL300"
         }
       ],
       "prerequisite": {
@@ -4336,7 +4336,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "CHL438"
         }
       ],
       "prerequisite": {
@@ -4368,7 +4368,7 @@
           ],
           "startTime": "08:40",
           "endTime": "10:00",
-          "room": ""
+          "room": "HILTHR"
         }
       ],
       "prerequisite": {
@@ -4397,7 +4397,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "ODEN100"
         }
       ],
       "prerequisite": {
@@ -4426,7 +4426,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "WRIGHT305"
         }
       ],
       "prerequisite": {
@@ -4457,7 +4457,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "CHL320"
         }
       ],
       "prerequisite": {
@@ -4490,7 +4490,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "CHL320"
         }
       ],
       "prerequisite": {
@@ -4522,7 +4522,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "CHL320"
         }
       ],
       "prerequisite": {
@@ -4554,7 +4554,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "CHL320"
         }
       ],
       "prerequisite": {
@@ -4587,7 +4587,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:00",
-          "room": ""
+          "room": "SMA201"
         }
       ],
       "prerequisite": {
@@ -4620,7 +4620,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:00",
-          "room": ""
+          "room": "SMA201"
         }
       ],
       "prerequisite": {
@@ -4653,7 +4653,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:00",
-          "room": ""
+          "room": "SMA201"
         }
       ],
       "prerequisite": {
@@ -4686,7 +4686,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "ODEN120"
         }
       ],
       "prerequisite": {
@@ -4718,7 +4718,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "TOM101"
         }
       ],
       "prerequisite": {
@@ -4750,7 +4750,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "ASC326"
         }
       ],
       "prerequisite": {
@@ -4783,7 +4783,7 @@
           ],
           "startTime": "15:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HIGAUD"
         }
       ],
       "prerequisite": {
@@ -4815,7 +4815,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "ASC326"
         }
       ],
       "prerequisite": {
@@ -4847,7 +4847,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "HAYES215"
         }
       ],
       "prerequisite": {
@@ -4879,7 +4879,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "CHL"
         }
       ],
       "prerequisite": {
@@ -4911,7 +4911,7 @@
           ],
           "startTime": "08:40",
           "endTime": "10:00",
-          "room": ""
+          "room": "CHL438"
         }
       ],
       "prerequisite": {
@@ -4942,7 +4942,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "LEN204"
         }
       ],
       "prerequisite": {
@@ -4975,7 +4975,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "LEN204"
         }
       ],
       "prerequisite": {
@@ -5007,7 +5007,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:30",
-          "room": ""
+          "room": "LEN104"
         }
       ],
       "prerequisite": {
@@ -5039,7 +5039,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "KEITH002"
         }
       ],
       "prerequisite": {
@@ -5069,7 +5069,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:30",
-          "room": ""
+          "room": "KEITH102"
         }
       ],
       "prerequisite": {
@@ -5099,7 +5099,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "KEITH102"
         }
       ],
       "prerequisite": {
@@ -5128,7 +5128,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "LEN104"
         }
       ],
       "prerequisite": {
@@ -5157,7 +5157,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "KEITH102"
         }
       ],
       "prerequisite": {
@@ -5218,7 +5218,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "LEN104"
         }
       ],
       "prerequisite": {
@@ -5250,7 +5250,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "CHVSEM"
         }
       ],
       "prerequisite": {
@@ -5283,7 +5283,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:00",
-          "room": ""
+          "room": "LEN204"
         }
       ],
       "prerequisite": {
@@ -5315,7 +5315,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "LEN204"
         }
       ],
       "prerequisite": {
@@ -5347,7 +5347,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "LEN104"
         }
       ],
       "prerequisite": {
@@ -5379,7 +5379,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "CHL320"
         }
       ],
       "prerequisite": {
@@ -5412,7 +5412,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "LEN104"
         }
       ],
       "prerequisite": {
@@ -5444,7 +5444,7 @@
           ],
           "startTime": "19:00",
           "endTime": "20:20",
-          "room": ""
+          "room": "LEN104"
         }
       ],
       "prerequisite": {
@@ -5477,7 +5477,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "KEITH102"
         }
       ],
       "prerequisite": {
@@ -5509,7 +5509,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "LEN104"
         }
       ],
       "prerequisite": {
@@ -5541,7 +5541,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "CHVSEM"
         }
       ],
       "prerequisite": {
@@ -5571,7 +5571,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "SMA306"
         }
       ],
       "prerequisite": {
@@ -5601,7 +5601,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "HSA220"
         }
       ],
       "prerequisite": {
@@ -5630,7 +5630,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "FSH205"
         }
       ],
       "prerequisite": {
@@ -5661,7 +5661,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "KEITH002"
         }
       ],
       "prerequisite": {
@@ -5693,7 +5693,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "KEITH102"
         }
       ],
       "prerequisite": {
@@ -5726,7 +5726,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "KEITH002"
         }
       ],
       "prerequisite": {
@@ -5758,7 +5758,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "LEN204"
         }
       ],
       "prerequisite": {
@@ -5790,7 +5790,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "LEN104"
         }
       ],
       "prerequisite": {
@@ -5823,7 +5823,7 @@
           ],
           "startTime": "15:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "LEN204"
         }
       ],
       "prerequisite": {
@@ -5855,7 +5855,7 @@
           ],
           "startTime": "08:40",
           "endTime": "10:00",
-          "room": ""
+          "room": "LEN104"
         }
       ],
       "prerequisite": {
@@ -5888,7 +5888,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "CHL438"
         }
       ],
       "prerequisite": {
@@ -5918,7 +5918,7 @@
           ],
           "startTime": "08:40",
           "endTime": "10:00",
-          "room": ""
+          "room": "KEITH002"
         }
       ],
       "prerequisite": {
@@ -5947,7 +5947,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "KEITH102"
         }
       ],
       "prerequisite": {
@@ -5978,7 +5978,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "GAL102"
         }
       ],
       "prerequisite": {
@@ -6009,7 +6009,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "KEITH102"
         }
       ],
       "prerequisite": {
@@ -6041,7 +6041,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "KEITH002"
         }
       ],
       "prerequisite": {
@@ -6092,7 +6092,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "SMA306"
         }
       ],
       "prerequisite": {
@@ -6125,7 +6125,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "SMA201"
         }
       ],
       "prerequisite": {
@@ -6158,7 +6158,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "HIGAUD"
         }
       ],
       "prerequisite": {
@@ -6190,7 +6190,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "ODEN110"
         }
       ],
       "prerequisite": {
@@ -6240,7 +6240,7 @@
           ],
           "startTime": "08:40",
           "endTime": "10:00",
-          "room": ""
+          "room": "TOM207"
         }
       ],
       "prerequisite": {
@@ -6272,7 +6272,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "ODEN100"
         }
       ],
       "prerequisite": {
@@ -6324,7 +6324,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "ODEN100"
         }
       ],
       "prerequisite": {
@@ -6357,7 +6357,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "CHVSEM"
         }
       ],
       "prerequisite": {
@@ -6390,7 +6390,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "CHVSEM"
         }
       ],
       "prerequisite": {
@@ -6422,7 +6422,7 @@
           ],
           "startTime": "08:40",
           "endTime": "10:00",
-          "room": ""
+          "room": "KEITH102"
         }
       ],
       "prerequisite": {
@@ -6453,7 +6453,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "TMB4"
         }
       ],
       "prerequisite": {
@@ -6505,7 +6505,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "TOM206"
         }
       ],
       "prerequisite": {
@@ -6535,7 +6535,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "CHL200"
         }
       ],
       "prerequisite": {
@@ -6567,7 +6567,7 @@
           ],
           "startTime": "08:40",
           "endTime": "10:00",
-          "room": ""
+          "room": "ODEN120"
         }
       ],
       "prerequisite": {
@@ -6599,7 +6599,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "ODEN110"
         }
       ],
       "prerequisite": {
@@ -6632,7 +6632,7 @@
           ],
           "startTime": "15:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "GAL101"
         }
       ],
       "prerequisite": {
@@ -6665,7 +6665,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "GAL101"
         }
       ],
       "prerequisite": {
@@ -6698,7 +6698,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "ODEN400"
         }
       ],
       "prerequisite": {
@@ -6730,7 +6730,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "CHVSEM"
         }
       ],
       "prerequisite": {
@@ -6763,7 +6763,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "CHVSEM"
         }
       ],
       "prerequisite": {
@@ -6795,7 +6795,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "CHVSEM"
         }
       ],
       "prerequisite": {
@@ -6827,7 +6827,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "ODEN110"
         }
       ],
       "prerequisite": {
@@ -6859,7 +6859,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "CHL200"
         }
       ],
       "prerequisite": {
@@ -6892,7 +6892,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:00",
-          "room": ""
+          "room": "ODEN300"
         }
       ],
       "prerequisite": {
@@ -6924,7 +6924,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "ODEN400"
         }
       ],
       "prerequisite": {
@@ -6953,7 +6953,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "ASC114"
         }
       ],
       "prerequisite": {
@@ -6984,7 +6984,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "TMB4"
         }
       ],
       "prerequisite": {
@@ -7015,7 +7015,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "CHL438"
         }
       ],
       "prerequisite": {
@@ -7046,7 +7046,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "LEN104"
         }
       ],
       "prerequisite": {
@@ -7077,7 +7077,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "CHL438"
         }
       ],
       "prerequisite": {
@@ -7108,7 +7108,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "ODEN200"
         }
       ],
       "prerequisite": {
@@ -7139,7 +7139,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "TMB4"
         }
       ],
       "prerequisite": {
@@ -7168,7 +7168,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "ODEN100"
         }
       ],
       "prerequisite": {
@@ -7197,7 +7197,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "CHL438"
         }
       ],
       "prerequisite": {
@@ -7228,7 +7228,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "ODEN100"
         }
       ],
       "prerequisite": {
@@ -7282,7 +7282,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "KEITH002"
         }
       ],
       "prerequisite": {
@@ -7333,7 +7333,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "ODEN120"
         }
       ],
       "prerequisite": {
@@ -7389,7 +7389,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "ODEN120"
         }
       ],
       "prerequisite": {
@@ -7420,7 +7420,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "TMB5"
         }
       ],
       "prerequisite": {
@@ -7472,7 +7472,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "SMA215"
         }
       ],
       "prerequisite": {
@@ -7503,7 +7503,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "ODEN200"
         }
       ],
       "prerequisite": {
@@ -7536,7 +7536,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "HAYES311"
         }
       ],
       "prerequisite": {
@@ -7569,7 +7569,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "HAYES311"
         }
       ],
       "prerequisite": {
@@ -7602,7 +7602,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "HAYES311"
         }
       ],
       "prerequisite": {
@@ -7635,7 +7635,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:00",
-          "room": ""
+          "room": "HAYES311"
         }
       ],
       "prerequisite": {
@@ -7668,7 +7668,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "HAYES203"
         }
       ],
       "prerequisite": {
@@ -7701,7 +7701,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "PRCL09"
         }
       ],
       "prerequisite": {
@@ -7734,7 +7734,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:00",
-          "room": ""
+          "room": "HAYES203"
         }
       ],
       "prerequisite": {
@@ -7767,7 +7767,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "HAYES215"
         }
       ],
       "prerequisite": {
@@ -7800,7 +7800,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "PRCL09"
         }
       ],
       "prerequisite": {
@@ -7832,7 +7832,7 @@
           ],
           "startTime": "08:40",
           "endTime": "10:00",
-          "room": ""
+          "room": "HAYES215"
         }
       ],
       "prerequisite": {
@@ -7864,7 +7864,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "HAYES203"
         }
       ],
       "prerequisite": {
@@ -7895,7 +7895,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "HAYES215"
         }
       ],
       "prerequisite": {
@@ -7950,7 +7950,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "PRCL09"
         }
       ],
       "prerequisite": {
@@ -7983,7 +7983,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "PRCL09"
         }
       ],
       "prerequisite": {
@@ -8017,7 +8017,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:00",
-          "room": ""
+          "room": "HAYES215"
         }
       ],
       "prerequisite": {
@@ -8050,7 +8050,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "HAYES203"
         }
       ],
       "prerequisite": {
@@ -8083,7 +8083,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "HAYES215"
         }
       ],
       "prerequisite": {
@@ -8116,7 +8116,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "HAYES203"
         }
       ],
       "prerequisite": {
@@ -8149,7 +8149,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:00",
-          "room": ""
+          "room": "HAYES311"
         }
       ],
       "prerequisite": {
@@ -8182,7 +8182,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:00",
-          "room": ""
+          "room": "HAYES311"
         }
       ],
       "prerequisite": {
@@ -8214,7 +8214,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "HAYES215"
         }
       ],
       "prerequisite": {
@@ -8245,7 +8245,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:00",
-          "room": ""
+          "room": "PRCL09"
         }
       ],
       "prerequisite": {
@@ -8278,7 +8278,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:00",
-          "room": ""
+          "room": "ASC125"
         },
         {
           "days": [
@@ -8319,7 +8319,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:00",
-          "room": ""
+          "room": "CHL200"
         }
       ],
       "prerequisite": {
@@ -8352,7 +8352,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "CHL200"
         }
       ],
       "prerequisite": {
@@ -8383,7 +8383,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "ODEN100"
         }
       ],
       "prerequisite": {
@@ -8414,7 +8414,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "ASC120"
         }
       ],
       "prerequisite": {
@@ -8445,7 +8445,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "CHL300"
         },
         {
           "days": [
@@ -8487,7 +8487,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "ASC202"
         },
         {
           "days": [
@@ -8529,7 +8529,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "ASC126"
         }
       ],
       "prerequisite": {
@@ -8561,7 +8561,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "ASC002"
         }
       ],
       "prerequisite": {
@@ -8593,7 +8593,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "ASC125"
         },
         {
           "days": [
@@ -8633,7 +8633,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:30",
-          "room": ""
+          "room": "ASC125"
         },
         {
           "days": [
@@ -8676,7 +8676,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "ASC225"
         }
       ],
       "prerequisite": {
@@ -8709,7 +8709,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "ASC225"
         }
       ],
       "prerequisite": {
@@ -8741,7 +8741,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "GAL101"
         }
       ],
       "prerequisite": {
@@ -8773,7 +8773,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "ASC019"
         }
       ],
       "prerequisite": {
@@ -8805,7 +8805,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "ASC201"
         },
         {
           "days": [
@@ -8848,7 +8848,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "ASC125"
         }
       ],
       "prerequisite": {
@@ -8880,7 +8880,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "ASC202"
         }
       ],
       "prerequisite": {
@@ -8912,7 +8912,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "ASC201"
         }
       ],
       "prerequisite": {
@@ -8943,7 +8943,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "ASC326"
         },
         {
           "days": [
@@ -8986,7 +8986,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "ASC326"
         }
       ],
       "prerequisite": {
@@ -9019,7 +9019,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "ASC120"
         },
         {
           "days": [
@@ -9059,7 +9059,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "ASC225"
         },
         {
           "days": [
@@ -9101,7 +9101,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "ASC114"
         }
       ],
       "prerequisite": {
@@ -9133,7 +9133,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "ASC126"
         }
       ],
       "prerequisite": {
@@ -9162,7 +9162,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "ASC220"
         }
       ],
       "prerequisite": {
@@ -9193,7 +9193,7 @@
           ],
           "startTime": "15:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "ASC120"
         }
       ],
       "prerequisite": {
@@ -9249,7 +9249,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "ASC125"
         }
       ],
       "prerequisite": {
@@ -9281,7 +9281,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "ASC120"
         }
       ],
       "prerequisite": {
@@ -9314,7 +9314,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:00",
-          "room": ""
+          "room": "ASC125"
         }
       ],
       "prerequisite": {
@@ -9347,7 +9347,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "ASC126"
         },
         {
           "days": [
@@ -9386,7 +9386,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "ASC226"
         },
         {
           "days": [
@@ -9429,7 +9429,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:00",
-          "room": ""
+          "room": "PRCL09"
         },
         {
           "days": [
@@ -9470,7 +9470,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "ASC201"
         }
       ],
       "prerequisite": {
@@ -9503,7 +9503,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:00",
-          "room": ""
+          "room": "ASC126"
         }
       ],
       "prerequisite": {
@@ -9536,7 +9536,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "ASC126"
         }
       ],
       "prerequisite": {
@@ -9567,7 +9567,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:00",
-          "room": ""
+          "room": "ASC225"
         }
       ],
       "prerequisite": {
@@ -9598,7 +9598,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "ASC201"
         }
       ],
       "prerequisite": {
@@ -9630,7 +9630,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "ASC226"
         }
       ],
       "prerequisite": {
@@ -9662,7 +9662,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "PRC210"
         }
       ],
       "prerequisite": {
@@ -9693,7 +9693,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:00",
-          "room": ""
+          "room": "STR012"
         },
         {
           "days": [
@@ -9736,7 +9736,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:00",
-          "room": ""
+          "room": "STR012"
         }
       ],
       "prerequisite": {
@@ -10912,7 +10912,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "PRC210"
         }
       ],
       "prerequisite": {
@@ -10944,7 +10944,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "STR029"
         }
       ],
       "prerequisite": {
@@ -12119,7 +12119,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "STR029"
         }
       ],
       "prerequisite": {
@@ -12152,7 +12152,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "STR012"
         }
       ],
       "prerequisite": {
@@ -13306,7 +13306,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "STR103"
         }
       ],
       "prerequisite": {
@@ -14457,7 +14457,7 @@
           ],
           "startTime": "19:30",
           "endTime": "21:45",
-          "room": ""
+          "room": "STR116"
         }
       ],
       "prerequisite": {
@@ -14488,7 +14488,7 @@
           ],
           "startTime": "19:30",
           "endTime": "21:30",
-          "room": ""
+          "room": "STR103"
         }
       ],
       "prerequisite": {
@@ -14520,7 +14520,7 @@
           ],
           "startTime": "12:00",
           "endTime": "13:00",
-          "room": ""
+          "room": "STR116"
         },
         {
           "days": [
@@ -14627,7 +14627,7 @@
           ],
           "startTime": "12:00",
           "endTime": "13:00",
-          "room": ""
+          "room": "STR103"
         },
         {
           "days": [
@@ -14666,7 +14666,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "STR103"
         },
         {
           "days": [
@@ -14750,7 +14750,7 @@
           ],
           "startTime": "16:15",
           "endTime": "17:45",
-          "room": ""
+          "room": "STR116"
         }
       ],
       "prerequisite": {
@@ -14781,7 +14781,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "PRC210"
         },
         {
           "days": [
@@ -14933,7 +14933,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "SMA306"
         }
       ],
       "prerequisite": {
@@ -14964,7 +14964,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "SMA306"
         }
       ],
       "prerequisite": {
@@ -14996,7 +14996,7 @@
           ],
           "startTime": "08:40",
           "endTime": "10:00",
-          "room": ""
+          "room": "SMA202"
         }
       ],
       "prerequisite": {
@@ -15028,7 +15028,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "FSH103"
         }
       ],
       "prerequisite": {
@@ -15059,7 +15059,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "SMA308"
         }
       ],
       "prerequisite": {
@@ -15091,7 +15091,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "TOM101"
         }
       ],
       "prerequisite": {
@@ -15123,7 +15123,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "SMA215"
         }
       ],
       "prerequisite": {
@@ -15156,7 +15156,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "SMA308"
         }
       ],
       "prerequisite": {
@@ -15209,7 +15209,7 @@
           ],
           "startTime": "15:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "ODEN110"
         }
       ],
       "prerequisite": {
@@ -15241,7 +15241,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:30",
-          "room": ""
+          "room": "ODEN120"
         }
       ],
       "prerequisite": {
@@ -15274,7 +15274,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "ASC202"
         }
       ],
       "prerequisite": {
@@ -15306,7 +15306,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "SMA201"
         }
       ],
       "prerequisite": {
@@ -15339,7 +15339,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "ODEN300"
         }
       ],
       "prerequisite": {
@@ -15371,7 +15371,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "ODEN120"
         }
       ],
       "prerequisite": {
@@ -15404,7 +15404,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "ODEN110"
         }
       ],
       "prerequisite": {
@@ -15436,7 +15436,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "ASC225"
         }
       ],
       "prerequisite": {
@@ -15468,7 +15468,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "CHL300"
         }
       ],
       "prerequisite": {
@@ -15498,7 +15498,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "ODEN110"
         }
       ],
       "prerequisite": {
@@ -15530,7 +15530,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "ODEN400"
         }
       ],
       "prerequisite": {
@@ -15561,7 +15561,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "CHVSEM"
         }
       ],
       "prerequisite": {
@@ -15615,7 +15615,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "HAYES213"
         }
       ],
       "prerequisite": {
@@ -15649,7 +15649,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "CHL320"
         }
       ],
       "prerequisite": {
@@ -15681,7 +15681,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:30",
-          "room": ""
+          "room": "HAYES109"
         }
       ],
       "prerequisite": {
@@ -15714,7 +15714,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "HAYES109"
         }
       ],
       "prerequisite": {
@@ -15745,7 +15745,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HAYES105"
         }
       ],
       "prerequisite": {
@@ -15776,7 +15776,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HAYES105"
         }
       ],
       "prerequisite": {
@@ -15809,7 +15809,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "HAYES109"
         }
       ],
       "prerequisite": {
@@ -15840,7 +15840,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "HAYES105"
         }
       ],
       "prerequisite": {
@@ -15871,7 +15871,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HAYES105"
         }
       ],
       "prerequisite": {
@@ -15904,7 +15904,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "HAYES213"
         }
       ],
       "prerequisite": {
@@ -15937,7 +15937,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "HAYES203"
         }
       ],
       "prerequisite": {
@@ -16014,7 +16014,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "HAYES213"
         }
       ],
       "prerequisite": {
@@ -16047,7 +16047,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "HAYES213"
         }
       ],
       "prerequisite": {
@@ -16079,7 +16079,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HAYES019"
         }
       ],
       "prerequisite": {
@@ -16111,7 +16111,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "HAYES019"
         }
       ],
       "prerequisite": {
@@ -16166,7 +16166,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:00",
-          "room": ""
+          "room": "ODEN300"
         }
       ],
       "prerequisite": {
@@ -16197,7 +16197,7 @@
           ],
           "startTime": "15:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "ODEN300"
         }
       ],
       "prerequisite": {
@@ -16227,7 +16227,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "ODEN400"
         }
       ],
       "prerequisite": {
@@ -16257,7 +16257,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "ODEN300"
         }
       ],
       "prerequisite": {
@@ -16287,7 +16287,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "ODEN400"
         }
       ],
       "prerequisite": {
@@ -16318,7 +16318,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "ODEN300"
         }
       ],
       "prerequisite": {
@@ -16349,7 +16349,7 @@
           ],
           "startTime": "15:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "CHL320"
         }
       ],
       "prerequisite": {
@@ -16382,7 +16382,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "ODEN110"
         }
       ],
       "prerequisite": {
@@ -16415,7 +16415,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:00",
-          "room": ""
+          "room": "ODEN110"
         }
       ],
       "prerequisite": {
@@ -16448,7 +16448,7 @@
           ],
           "startTime": "09:10",
           "endTime": "10:00",
-          "room": ""
+          "room": "ODEN110"
         }
       ],
       "prerequisite": {
@@ -16481,7 +16481,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "ODEN110"
         }
       ],
       "prerequisite": {
@@ -16513,7 +16513,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "SMA306"
         }
       ],
       "prerequisite": {
@@ -16545,7 +16545,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "SMA306"
         }
       ],
       "prerequisite": {
@@ -16577,7 +16577,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "ODEN120"
         }
       ],
       "prerequisite": {
@@ -16609,7 +16609,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "ODEN120"
         }
       ],
       "prerequisite": {
@@ -16641,7 +16641,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "CHL320"
         }
       ],
       "prerequisite": {
@@ -16672,7 +16672,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "ODEN400"
         }
       ],
       "prerequisite": {
@@ -16689,7 +16689,7 @@
       "courseCode": "PSCI 447",
       "title": "Inequality and Democracy",
       "credits": 4,
-      "permission": null,
+      "permission": "PI",
       "seatLimit": 15,
       "seatsEnrolled": 14,
       "instructors": [
@@ -16703,7 +16703,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "OCOSEM"
         }
       ],
       "prerequisite": {
@@ -16734,7 +16734,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "ODEN400"
         }
       ],
       "prerequisite": {
@@ -16766,7 +16766,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "ODEN300"
         }
       ],
       "prerequisite": {
@@ -16821,7 +16821,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "SMA201"
         }
       ],
       "prerequisite": {
@@ -16854,7 +16854,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:00",
-          "room": ""
+          "room": "SMA215"
         }
       ],
       "prerequisite": {
@@ -16887,7 +16887,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "SMA201"
         }
       ],
       "prerequisite": {
@@ -16919,7 +16919,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "SMA202"
         }
       ],
       "prerequisite": {
@@ -16952,7 +16952,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:00",
-          "room": ""
+          "room": "SMA202"
         }
       ],
       "prerequisite": {
@@ -16985,7 +16985,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "SMA306"
         }
       ],
       "prerequisite": {
@@ -17018,7 +17018,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "GAL101"
         }
       ],
       "prerequisite": {
@@ -17051,7 +17051,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "SMA215"
         }
       ],
       "prerequisite": {
@@ -17084,7 +17084,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "SMA306"
         }
       ],
       "prerequisite": {
@@ -17117,7 +17117,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "SMA215"
         }
       ],
       "prerequisite": {
@@ -17149,7 +17149,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "SMA202"
         }
       ],
       "prerequisite": {
@@ -17182,7 +17182,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "SMA202"
         }
       ],
       "prerequisite": {
@@ -17215,7 +17215,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:00",
-          "room": ""
+          "room": "SMA202"
         }
       ],
       "prerequisite": {
@@ -17247,7 +17247,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "TOM101"
         }
       ],
       "prerequisite": {
@@ -17279,7 +17279,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "SMA201"
         }
       ],
       "prerequisite": {
@@ -17312,7 +17312,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "SMA308"
         }
       ],
       "prerequisite": {
@@ -17344,7 +17344,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "SMA306"
         }
       ],
       "prerequisite": {
@@ -17376,7 +17376,7 @@
           ],
           "startTime": "08:40",
           "endTime": "10:00",
-          "room": ""
+          "room": "SMA308"
         }
       ],
       "prerequisite": {
@@ -17406,7 +17406,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "OCOSEM"
         }
       ],
       "prerequisite": {
@@ -17439,7 +17439,7 @@
           ],
           "startTime": "15:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "SMA202"
         }
       ],
       "prerequisite": {
@@ -17490,7 +17490,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "SMA308"
         }
       ],
       "prerequisite": {
@@ -17521,7 +17521,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "TOM206"
         }
       ],
       "prerequisite": {
@@ -17553,7 +17553,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "CHL438"
         }
       ],
       "prerequisite": {
@@ -17585,7 +17585,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "SMA201"
         }
       ],
       "prerequisite": {
@@ -17639,7 +17639,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "CHL200"
         }
       ],
       "prerequisite": {
@@ -17672,7 +17672,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "CHL200"
         }
       ],
       "prerequisite": {
@@ -17704,7 +17704,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": ""
+          "room": "ASC201"
         }
       ],
       "prerequisite": {
@@ -17736,7 +17736,7 @@
           ],
           "startTime": "08:40",
           "endTime": "10:00",
-          "room": ""
+          "room": "ASC225"
         }
       ],
       "prerequisite": {
@@ -17768,7 +17768,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "SMA202"
         }
       ],
       "prerequisite": {
@@ -17800,7 +17800,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:30",
-          "room": ""
+          "room": "CHL200"
         }
       ],
       "prerequisite": {
@@ -17833,7 +17833,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "CHVSEM"
         }
       ],
       "prerequisite": {
@@ -17864,7 +17864,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "OCOSEM"
         }
       ],
       "prerequisite": {
@@ -17895,7 +17895,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "ODEN100"
         }
       ],
       "prerequisite": {
@@ -17926,7 +17926,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "KEITH102"
         }
       ],
       "prerequisite": {
@@ -17955,7 +17955,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "KEITH002"
         }
       ],
       "prerequisite": {
@@ -17987,7 +17987,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": ""
+          "room": "TMB5"
         }
       ],
       "prerequisite": {
@@ -18018,7 +18018,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "ODEN200"
         }
       ],
       "prerequisite": {
@@ -18071,7 +18071,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "CHL200"
         }
       ],
       "prerequisite": {
@@ -18104,7 +18104,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "TRL101"
         }
       ],
       "prerequisite": {
@@ -18137,7 +18137,7 @@
           ],
           "startTime": "15:10",
           "endTime": "16:00",
-          "room": ""
+          "room": "CHL200"
         }
       ],
       "prerequisite": {
@@ -18170,7 +18170,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:00",
-          "room": ""
+          "room": "ODEN110"
         }
       ],
       "prerequisite": {
@@ -18202,7 +18202,7 @@
           ],
           "startTime": "19:00",
           "endTime": "20:20",
-          "room": ""
+          "room": "ODEN300"
         }
       ],
       "prerequisite": {
@@ -18235,7 +18235,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "CHL300"
         }
       ],
       "prerequisite": {
@@ -18267,7 +18267,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": ""
+          "room": "ODEN200"
         }
       ],
       "prerequisite": {
@@ -18299,7 +18299,7 @@
           ],
           "startTime": "08:10",
           "endTime": "09:30",
-          "room": ""
+          "room": "ODEN110"
         }
       ],
       "prerequisite": {
@@ -18332,7 +18332,7 @@
           ],
           "startTime": "11:10",
           "endTime": "12:00",
-          "room": ""
+          "room": "ODEN400"
         }
       ],
       "prerequisite": {
@@ -18365,7 +18365,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:00",
-          "room": ""
+          "room": "ODEN400"
         }
       ],
       "prerequisite": {
@@ -18398,7 +18398,7 @@
           ],
           "startTime": "12:10",
           "endTime": "13:00",
-          "room": ""
+          "room": "ODEN400"
         }
       ],
       "prerequisite": {
@@ -18431,7 +18431,7 @@
           ],
           "startTime": "10:10",
           "endTime": "11:00",
-          "room": ""
+          "room": "ODEN300"
         }
       ],
       "prerequisite": {
@@ -18461,7 +18461,7 @@
           ],
           "startTime": "08:40",
           "endTime": "10:00",
-          "room": ""
+          "room": "ODEN200"
         }
       ],
       "prerequisite": {
@@ -18493,7 +18493,7 @@
           ],
           "startTime": "09:40",
           "endTime": "11:00",
-          "room": ""
+          "room": "LEN104"
         }
       ],
       "prerequisite": {
@@ -18524,7 +18524,7 @@
           ],
           "startTime": "19:00",
           "endTime": "22:00",
-          "room": ""
+          "room": "OCOSEM"
         }
       ],
       "prerequisite": {
