@@ -4,7 +4,7 @@
     "id": "spring-2027",
     "label": "Spring 2027"
   },
-  "importedAt": "2026-12-16T20:29:31.917Z",
+  "importedAt": "2026-12-17T17:23:52.190Z",
   "sections": [
     {
       "crn": "10369",
@@ -278,7 +278,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": "TMB5"
+          "room": "ODEN100"
         }
       ],
       "prerequisite": {
@@ -4874,12 +4874,19 @@
       "meetings": [
         {
           "days": [
-            "W",
+            "W"
+          ],
+          "startTime": "14:10",
+          "endTime": "15:30",
+          "room": "ASC114"
+        },
+        {
+          "days": [
             "F"
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": "CHL"
+          "room": ""
         }
       ],
       "prerequisite": {
@@ -7168,7 +7175,7 @@
           ],
           "startTime": "13:10",
           "endTime": "16:00",
-          "room": "ODEN100"
+          "room": "TMB5"
         }
       ],
       "prerequisite": {
@@ -15306,7 +15313,7 @@
           ],
           "startTime": "14:10",
           "endTime": "15:30",
-          "room": "SMA201"
+          "room": "ASC202"
         }
       ],
       "prerequisite": {
