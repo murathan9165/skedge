@@ -4,7 +4,7 @@
     "id": "spring-2027",
     "label": "Spring 2027"
   },
-  "importedAt": "2026-12-17T17:23:52.190Z",
+  "importedAt": "2026-12-18T17:00:02.229Z",
   "sections": [
     {
       "crn": "10369",
@@ -8780,7 +8780,7 @@
           ],
           "startTime": "14:40",
           "endTime": "16:00",
-          "room": "ASC019"
+          "room": "HSA220"
         }
       ],
       "prerequisite": {
@@ -18372,7 +18372,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:00",
-          "room": "ODEN400"
+          "room": "ODEN110"
         }
       ],
       "prerequisite": {
