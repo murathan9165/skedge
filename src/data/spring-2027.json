@@ -4,7 +4,7 @@
     "id": "spring-2027",
     "label": "Spring 2027"
   },
-  "importedAt": "2026-12-18T17:00:02.229Z",
+  "importedAt": "2026-12-21T20:30:45.636Z",
   "sections": [
     {
       "crn": "10369",
@@ -108,7 +108,7 @@
       "courseCode": "AMST 209",
       "title": "American Visual Culture",
       "credits": 4,
-      "permission": null,
+      "permission": "PI",
       "seatLimit": 15,
       "seatsEnrolled": 15,
       "instructors": [
@@ -1709,7 +1709,7 @@
       "credits": 2,
       "permission": "PI",
       "seatLimit": 14,
-      "seatsEnrolled": 13,
+      "seatsEnrolled": 12,
       "instructors": [
         "Gillen, K"
       ],
@@ -1771,7 +1771,7 @@
       "credits": 2,
       "permission": "PI",
       "seatLimit": 14,
-      "seatsEnrolled": 13,
+      "seatsEnrolled": 12,
       "instructors": [
         "Fahey, C"
       ],
@@ -1833,7 +1833,7 @@
       "credits": 2,
       "permission": "PI",
       "seatLimit": 14,
-      "seatsEnrolled": 14,
+      "seatsEnrolled": 13,
       "instructors": [
         "Moyer-Horner, L"
       ],
@@ -1992,7 +1992,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 30,
-      "seatsEnrolled": 29,
+      "seatsEnrolled": 28,
       "instructors": [
         "Clements, R"
       ],
@@ -2740,7 +2740,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 28,
-      "seatsEnrolled": 28,
+      "seatsEnrolled": 27,
       "instructors": [
         "Hunsen, M"
       ],
@@ -7381,7 +7381,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 30,
-      "seatsEnrolled": 24,
+      "seatsEnrolled": 23,
       "instructors": [
         "Leibowitz, L",
         "Novikoff, A"
@@ -8938,7 +8938,7 @@
       "credits": 6,
       "permission": "PI",
       "seatLimit": 20,
-      "seatsEnrolled": 21,
+      "seatsEnrolled": 20,
       "instructors": [
         "Dubrovic, S"
       ],
@@ -9496,7 +9496,7 @@
       "credits": 4,
       "permission": "PI",
       "seatLimit": 18,
-      "seatsEnrolled": 20,
+      "seatsEnrolled": 19,
       "instructors": [
         "Hedeen, K"
       ],
