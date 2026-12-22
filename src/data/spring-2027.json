@@ -4,7 +4,7 @@
     "id": "spring-2027",
     "label": "Spring 2027"
   },
-  "importedAt": "2026-12-21T20:30:45.636Z",
+  "importedAt": "2026-12-22T18:25:42.168Z",
   "sections": [
     {
       "crn": "10369",
@@ -123,7 +123,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": "TMB5"
+          "room": "HSA220"
         }
       ],
       "prerequisite": {
@@ -1614,7 +1614,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 12,
-      "seatsEnrolled": 3,
+      "seatsEnrolled": 4,
       "instructors": [
         "Kilic-Schubel, N"
       ],
@@ -5608,7 +5608,7 @@
           ],
           "startTime": "13:10",
           "endTime": "14:30",
-          "room": "HSA220"
+          "room": "TMB5"
         }
       ],
       "prerequisite": {
@@ -9275,7 +9275,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 15,
-      "seatsEnrolled": 12,
+      "seatsEnrolled": 13,
       "instructors": [
         "McGavran, J"
       ],
@@ -9729,7 +9729,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 25,
-      "seatsEnrolled": 14,
+      "seatsEnrolled": 15,
       "instructors": [
         "Feller, R"
       ],
@@ -12114,7 +12114,7 @@
       "credits": 4,
       "permission": null,
       "seatLimit": 12,
-      "seatsEnrolled": 7,
+      "seatsEnrolled": 8,
       "instructors": [
         "Sanders, R"
       ],
